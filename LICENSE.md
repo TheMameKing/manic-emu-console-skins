@@ -1,0 +1,13 @@
+[LICENSE.txt](https://github.com/user-attachments/files/35576722/LICENSE.txt)
+Arcade Skins for Manic EMU
+
+Copyright (c) 2026 TheMameKing
+
+Licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code:        https://creativecommons.org/licenses/by/4.0/legalcode
+
+Under CC BY 4.0, anyone may share and adapt these skins, including commercially,
+as long as they give credit to TheMameKing, link to the license, and indicate if
+changes were made.
