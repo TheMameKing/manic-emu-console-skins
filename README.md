@@ -46,8 +46,8 @@ Zip names follow this pattern:
 | Joystick, Dynamic Island | `... Genesis Dynamic Island Zip`, `... Genesis Dynamic Island Full Screen Zip` |
 | D-pad, notch iPhone | `... Genesis D-Pad Zip`, `... Genesis D-Pad Full Screen Zip` |
 | D-pad, Dynamic Island | `... Genesis D-Pad Dynamic Island Zip`, `... Genesis D-Pad Dynamic Island Full Screen Zip` |
-| Left-handed | add `Left-Handed` to any of the above (`... Genesis Pro Left-Handed Zip` for the notch layout) |
-| Left-handed, real pad order | add `Left-Handed Pad Order` (see below) |
+| Left-handed Mirror | add `Left-Handed` to any of the above (`... Genesis Pro Left-Handed Zip` for the notch layout) |
+| Left-handed, real pad order | add `... Genesis Pro Left-Handed Pad_Order Zip `, `... Dynamic Island Full Screen Left-Handed Pad_Order Zip`  (see below) |
 
 ### Button order
 
