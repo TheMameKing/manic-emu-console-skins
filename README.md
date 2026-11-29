@@ -4,18 +4,15 @@ Controller skins for **console games** in Manic EMU, made by the same author as 
 
 Looking for MAME / arcade skins? They live in the [arcade skins repo](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
-> **Experimental.** These skins are built from the arcade layouts and tested by me on [iPhone XR / MANIC EMU 2.0.2]. If a button does something unexpected on a game you play, please open an issue and tell me the game.
+> **Experimental.** These skins are built from the arcade layouts and tested by me on iPhone XR / MANIC EMU 2.0.2. If a button does something unexpected on a game you play, please open an issue and tell me the game.
 
 All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega or with Manic EMU. "Genesis" and "Mega Drive" are only used to say which system the skins are for.
 
-**[⬇ Download the skins from the Releases page ⬇]**
+**⬇ Download the skins from the Releases page ⬇**
 
-| System | Release |
-|---|---|
-| **Sega Genesis / Mega Drive** | [Genesis / Mega Drive](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis) |
-
-![First 20 colorways](files/photos/colors-layouts/console-skins-colorways.png)
-
+| System | Right-Handed | Left-Handed Mirrored | Left-Handed Pad Order
+|---|---|---|---|
+| **Sega Genesis / Mega Drive** | [Genesis / Mega Drive](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis) | [Mirrored](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-Left-Handed-Mirror) | [Pad Order](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-Left-Handed-Pad-Order)
 
 ## Genesis / Mega Drive
 
@@ -27,14 +24,14 @@ The same layouts and 22 colorways as the arcade skins, with the buttons wired to
 - **Original (notch)** and **Dynamic Island** versions, each with **Normal** and **Full Screen** looks. If your iPhone has a Dynamic Island, use the Dynamic Island skins so the controls stay clear of it. If it has an older notch or no island, use the Original ones.
 - **Right-handed and Left-handed** versions (see below).
 
-[TOTALS: 1,056 skins in 144 zips]
+TOTALS: 1,056 skins in 144 zips Split 48 zips per release
 
 ### Which zip do I need?
 
 Zip names follow this pattern:
 
 `[3 or 6]-Button Genesis [D-Pad] [Dynamic Island] [Full Screen] [Left-Handed] [Pad Order] Zip - Part [1, 2 or 3]`
-
+`[3 or 6]-Button Genesis [D-Pad] [Notch] [Full Screen] [Left-Handed] [Pad Order] Zip - Part [1, 2 or 3]`
 - **Normal**: the controls sit around the game screen.
 - **Full Screen**: the game fills the screen, and in landscape the buttons are drawn see-through on top of it.
 - **Part 1 / Part 2 / Part 3**: the 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout.
