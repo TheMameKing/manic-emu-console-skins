@@ -27,7 +27,7 @@ The same layouts and 22 colorways as the arcade skins, with the buttons wired to
 - **Original (notch)** and **Dynamic Island** versions, each with **Normal** and **Full Screen** looks. If your iPhone has a Dynamic Island, use the Dynamic Island skins so the controls stay clear of it. If it has an older notch or no island, use the Original ones.
 - **Right-handed and Left-handed** versions (see below).
 
-[TOTALS: 1.056 skins in 144 zips]
+[TOTALS: 1,056 skins in 144 zips]
 
 ### Which zip do I need?
 
