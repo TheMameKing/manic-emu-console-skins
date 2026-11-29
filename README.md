@@ -1,0 +1,110 @@
+# Console Skins for Manic EMU
+
+Controller skins for **console games** in Manic EMU, made by the same author as the [Arcade Skins for Manic EMU](https://github.com/TheMameKing/manic-emu-arcade-skins). Right now this repo has one system: **Sega Genesis / Mega Drive**. More systems may be added later.
+
+Looking for MAME / arcade skins? They live in the [arcade skins repo](https://github.com/TheMameKing/manic-emu-arcade-skins).
+
+> **Experimental.** These skins are built from the arcade layouts and tested by me on [iPhone XR / MANIC EMU 2.0.2]. If a button does something unexpected on a game you play, please open an issue and tell me the game.
+
+All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega or with Manic EMU. "Genesis" and "Mega Drive" are only used to say which system the skins are for.
+
+**[⬇ Download the skins from the Releases page ⬇]**
+
+| System | Release |
+|---|---|
+| **Sega Genesis / Mega Drive** | [Genesis / Mega Drive](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis) |
+
+![First 20 colorways](files/photos/colors-layouts/console-skins-colorways.png)
+
+
+## Genesis / Mega Drive
+
+The same layouts and 22 colorways as the arcade skins, with the buttons wired to the Genesis pad: **A, B, C** on the 3-button skins, and **X, Y, Z over A, B, C** on the 6-button skins, like a real 6-button Genesis controller. Each skin has the joystick or D-pad, the Start button, and the same Save / Load / Fast-Forward buttons as the arcade skins.
+
+- **3 Button**: A B C, for the standard 3-button pad.
+- **6 Button**: X Y Z on the top row, A B C on the bottom row. Use this for fighting games such as Street Fighter II and Mortal Kombat.
+- **Joystick or D-pad**: the same two control styles as the arcade skins. Genesis games were made for a D-pad, so the D-pad skins are the closest to the original controller.
+- **Original (notch)** and **Dynamic Island** versions, each with **Normal** and **Full Screen** looks. If your iPhone has a Dynamic Island, use the Dynamic Island skins so the controls stay clear of it. If it has an older notch or no island, use the Original ones.
+- **Right-handed and Left-handed** versions (see below).
+
+[TOTALS: 1.056 skins in 144 zips]
+
+### Which zip do I need?
+
+Zip names follow this pattern:
+
+`[3 or 6]-Button Genesis [D-Pad] [Dynamic Island] [Full Screen] [Left-Handed] [Pad Order] Zip - Part [1, 2 or 3]`
+
+- **Normal**: the controls sit around the game screen.
+- **Full Screen**: the game fills the screen, and in landscape the buttons are drawn see-through on top of it.
+- **Part 1 / Part 2 / Part 3**: the 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout.
+- No "Dynamic Island" in the name means the Original (notch) layout.
+
+| What you want | Look for |
+|---|---|
+| Joystick, notch iPhone | `6-Button Genesis Zip`, `6-Button Genesis Full Screen Zip` (and `3-Button`) |
+| Joystick, Dynamic Island | `... Genesis Dynamic Island Zip`, `... Genesis Dynamic Island Full Screen Zip` |
+| D-pad, notch iPhone | `... Genesis D-Pad Zip`, `... Genesis D-Pad Full Screen Zip` |
+| D-pad, Dynamic Island | `... Genesis D-Pad Dynamic Island Zip`, `... Genesis D-Pad Dynamic Island Full Screen Zip` |
+| Left-handed | add `Left-Handed` to any of the above (`... Genesis Pro Left-Handed Zip` for the notch layout) |
+| Left-handed, real pad order | add `Left-Handed Pad Order` (see below) |
+
+### Button order
+
+| Skin | Layout (left to right) |
+|---|---|
+| **6 Button** | top row **X Y Z**, bottom row **A B C** |
+| **3 Button** | **A B C** |
+
+The buttons follow the real Genesis pad, so a game's own button names (A, B, C, X, Y, Z) match what is on the skin.
+
+#### Left-handed: two orders
+
+On a left-handed skin the buttons are on the left side of the screen and the stick or D-pad is on the right. There are two versions, so you can pick the one that feels right for your hand. They have different names, so you can install both and switch between them.
+
+| Version | 6 Button reads (left to right) | 3 Button reads | Best for |
+|---|---|---|---|
+| **Left-Handed** | Z Y X / C B A | C B A | Players who want the first button (A, or X on 6 Button) nearest the middle of the screen, under the index finger, like the arcade left-handed skins |
+| **Left-Handed Pad Order** | X Y Z / A B C | A B C | Players who want the letters in the same order as a real Genesis pad |
+
+Not sure which? Try both and keep the one that feels better. If you're left-handed, I'd love to hear which one you prefer.
+
+## Installing from GitHub
+
+1. Download the zips you want.
+2. In the Files app, **press and hold** the zip, tap **Share**, then choose **Manic EMU**.
+3. The **ZIP File Handling** screen appears. **Tap the zip so the red check mark is on**, then tap **Confirm**. The check mark is what unzips the skins. If you skip it, Manic imports the zip as a game instead of as skins.
+4. In Manic EMU, assign the skin to your Genesis / Mega Drive games.
+
+There are pictures, steps for installing several zips at once, and what to do if you imported a zip as a game by mistake in the [arcade repo's install guide](https://github.com/TheMameKing/manic-emu-arcade-skins#installing-from-github). The steps are the same.
+
+**Prefer to install single skins?** Tap the zip in Files to unzip it, then tap a `.manicskin` file. It opens in Manic EMU and imports right away.
+
+## The 22 colorways
+
+Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, Ultraviolet, Rainbow Bright, Sakura, Emerald, Cyber Teal, Crimson Classic, Classic Cabinet, Nightfall Purple, Hot Pink, Plain Noir, Completely Rainbow, Whiskey, Gunmetal, Blood & Bone, plus **Soft Light** (off-white, no neon) and **Blackout** (dark body, dark buttons). All sets have all 22.
+
+## Known issues
+
+- The big **Insert Coin** button from the arcade skins is still on the skin. On these skins it sends the Select input, so there is no coin to insert. Whether it does anything depends on the game: in Fatal Fury 2 it does the taunt, and in Street Fighter II it does nothing in my testing. If a game uses a Select or Mode button, this is it.
+
+## Making your own console version of a skin
+
+People have been changing the `gameTypeIdentifier` in an arcade skin to use it on another system. That gets close, but the **button names also have to match the system**. Arcade skins use `l1` and `r1` for Buttons 5 and 6, and the Genesis has no `l1` or `r1`, so those two buttons do nothing and there is no C or Z. The Genesis inputs are `a`, `b`, `c`, `x`, `y` and `z`.
+
+To convert a 6-button arcade skin by hand: set `gameTypeIdentifier` to `public.aoshuang.game.md`, change the identifier and the name so it doesn't overwrite the arcade skin, and remap the inputs by position:
+
+| Arcade input | Position on the skin | Genesis input |
+|---|---|---|
+| `b` (Button 1) | top left | `x` |
+| `a` (Button 2) | top middle | `y` |
+| `y` (Button 3) | top right | `z` |
+| `x` (Button 4) | bottom left | `a` |
+| `l1` (Button 5) | bottom middle | `b` |
+| `r1` (Button 6) | bottom right | `c` |
+
+For a 3-button skin the map is `b` → `a`, `a` → `b`, `y` → `c`. Always set the inputs explicitly in every layout (portrait and landscape, and the iPhone and iPad layouts if present).
+
+## License
+
+Made by **TheMameKing** and released under **CC BY 4.0** (see [LICENSE](LICENSE)). You can share and adapt the skins, including commercially, as long as you give credit.
