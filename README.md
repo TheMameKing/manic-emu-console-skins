@@ -109,8 +109,6 @@ Things worth knowing:
   - Three settings to choose how widely the picture applies: **all systems**, **this system only**, or **this game only**. The default is **this system**.
   - **Remove background**.
 
-  Because the default is per system, all Flex skins on a system, including Manic's own, share the same background. That is the compromise that makes the background work with these skins.
-
  What's in the release
 
 | System | Controls |
