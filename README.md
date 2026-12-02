@@ -10,9 +10,9 @@ All art is original. No real game characters, logos or artwork appear on any ski
 
 **⬇ Download the skins from the Releases page ⬇**
 
-| System | Right-Handed | Left-Handed Mirrored | Left-Handed Pad Order
-|---|---|---|---|
-| **Sega Genesis / Mega Drive** | [Genesis / Mega Drive](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis) | [Mirrored](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-Left-Handed-Mirror) | [Pad Order](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-Left-Handed-Pad-Order)
+| System | Right-Handed | Left-Handed Mirrored | Left-Handed Pad Order | Flex |
+|---|---|---|---|---|
+| **Sega Genesis / Mega Drive** | [Genesis / Mega Drive](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis) | [Mirrored](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-Left-Handed-Mirror) | [Pad Order](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-Left-Handed-Pad-Order) | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-FLEX)
 
 ## Genesis / Mega Drive
 
@@ -81,9 +81,70 @@ There are pictures, steps for installing several zips at once, and what to do if
 
 Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, Ultraviolet, Rainbow Bright, Sakura, Emerald, Cyber Teal, Crimson Classic, Classic Cabinet, Nightfall Purple, Hot Pink, Plain Noir, Completely Rainbow, Whiskey, Gunmetal, Blood & Bone, plus **Soft Light** (off-white, no neon) and **Blackout** (dark body, dark buttons). All sets have all 22.
 
+## How flex skins work
+
+1. Start a game with a Flex skin.
+2. Tap the **flex button** (the little disc with four arrows, next to the menu button). The layout editor opens.
+3. The bar at the top of the editor has, from left to right:
+   - **Screen**: move and resize the game screen.
+   - **Button**: move and resize the controls. Drag a control to move it and use its corner to resize it.
+   - **Circular arrow**: puts the buttons and the screen back to their default places.
+   - **Picture button**: sets a background photo (see below).
+   - **X**: exits the editor.
+4. Exit the editor. Your layout is saved for that system, so every flex skin on that system starts from your layout.
+
+Things worth knowing:
+
+- **The menu button is the hamburger icon** (three lines). The flex button is the four arrows. They sit side by side, and both can be moved like any other control.
+- **Controls can overlap a little**, and you can stack them partly on top of each other. Each one still works.
+- **You can shrink a control until it is barely visible** if it is in the way, and it still works. Shrink the buttons you don't use.
+- **Left-handed?** There is no separate left-handed version. Just move the controls where you want them.
+- **The whole control presses down**, well included. Flex skins draw each control as one piece, so you won't see the cap sink into the well like on the normal skins.
+- **You can use your own photo as the background.** Tap the picture button in the editor. The menu has:
+  - **Add a picture** for the way you are holding the device (portrait or landscape, one each).
+  - Three settings to choose how widely the picture applies: **all systems**, **this system only**, or **this game only**. The default is **this system**.
+  - **Remove background**.
+
+  Because the default is per system, all Flex skins on a system, including Manic's own, share the same background. That is the compromise that makes the background work with these skins.
+
+ What's in the release
+
+| System | Controls |
+|---|---|
+| **Sega Genesis / Mega Drive** | 6 Button and 3 Button, with a **joystick** or a **D-pad**.
+- **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
+- The Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
+
+## Which zip do I need?
+
+Zip names follow this pattern:
+
+`[3-Button | 6-Button | Twin Stick][ Genesis] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
+
+Anything you leave out of the name is the default:
+
+| In the name | What it means |
+|---|---|
+| nothing after `Flex` | Joystick, 55% see-through, works on **iPhone and iPad** |
+| `D-Pad` | D-pad instead of a joystick |
+| `Solid` | Controls at full opacity. Easier to see if you have trouble with the dim ones. |
+| `Invisible` | Controls at 30%. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
+| `Tate` | Tall screen for vertical games |
+| `Genesis` | For Genesis / Mega Drive games (no `Genesis` means MAME / arcade) |
+| `iPhone Only` or `iPad Only` | A one-device copy, see below |
+| `Part 1 / 2 / 3` | The 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout. |
+
+One skin for iPhone and iPad, or one device only?
+The normal zips carry **both an iPhone and an iPad layout in the same skin**. Manic picks the right one for your device, so you grab one set and you are done.
+
+The `iPhone Only` and `iPad Only` zips are backups with a single layout, 55% opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
+
+
 ## Known issues
 
 - The big **Insert Coin** button from the arcade skins is still on the skin. On these skins it sends the Select input, so there is no coin to insert. Whether it does anything depends on the game: in Fatal Fury 2 it does the taunt, and in Street Fighter II it does nothing in my testing. If a game uses a Select or Mode button, this is it.
+- Flex skins draw each control as one piece, so buttons press down as a whole, well included.
+  
 
 ## Making your own console version of a skin
 
