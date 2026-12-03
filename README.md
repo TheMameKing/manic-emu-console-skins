@@ -13,7 +13,6 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | System | Right-Handed | Left-Handed Mirrored | Left-Handed Pad Order | Flex |
 |---|---|---|---|---|
 | **Sega Genesis / Mega Drive** | [Genesis / Mega Drive](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis) | [Mirrored](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-Left-Handed-Mirror) | [Pad Order](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-Left-Handed-Pad-Order) | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Genesis-FLEX)
-| Dreamcast | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Dreamcast-FLEX) 
 | All | [Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)]
 
 ## Starter Packs (Nightfall Purple)
