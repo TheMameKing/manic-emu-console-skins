@@ -130,6 +130,7 @@ Things worth knowing:
 | System | Controls |
 |---|---|
 | **Sega Genesis / Mega Drive** | 6 Button and 3 Button, with a **joystick** or a **D-pad**.
+| **Dreamcast** | 6 button with a **joystick** and **D-pad** combo
 - **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
 - The Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
 
