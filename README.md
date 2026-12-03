@@ -99,6 +99,21 @@ Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, 
    - **X**: exits the editor.
 4. Exit the editor. Your layout is saved for that system, so every flex skin on that system starts from your layout.
 
+
+**1. before and after.**
+
+<img src="images/flex/before-after.png" width="260" alt="what you can do with flex">
+
+**2. Dreamcast before and after flex.**
+
+<img src="images/flex/dreamcast-before.png" width="260" alt="Dreamcast with default button placement and black background"><img src="images/flex/dreamcast-after.png" width="260" alt="custom button placement and background">
+
+**3.One of the opacity levels.**
+
+<img src="images/flex/opactiy.png" width="260" alt="the standard opacity">
+
+</details>
+
 Things worth knowing:
 
 - **The menu button is the hamburger icon** (three lines). The flex button is the four arrows. They sit side by side, and both can be moved like any other control.
