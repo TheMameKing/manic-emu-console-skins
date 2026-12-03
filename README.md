@@ -112,7 +112,6 @@ Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, 
 
 <img src="images/flex/opactiy.png" width="260" alt="the standard opacity">
 
-</details>
 
 Things worth knowing:
 
