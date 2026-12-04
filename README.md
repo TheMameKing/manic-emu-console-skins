@@ -1,6 +1,6 @@
 # Console Skins for Manic EMU
 
-Controller skins for **console games** in Manic EMU, made by the same author as the [Arcade Skins for Manic EMU](https://github.com/TheMameKing/manic-emu-arcade-skins). Right now this repo has one system: **Sega Genesis / Mega Drive**. More systems may be added later.
+Controller skins for **console games** in Manic EMU, made by the same author as the [Arcade Skins for Manic EMU](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
 Looking for MAME / arcade skins? They live in the [arcade skins repo](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
