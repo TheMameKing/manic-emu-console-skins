@@ -6,7 +6,7 @@ Looking for MAME / arcade skins? They live in the [arcade skins repo](https://gi
 
 > **Experimental.** These skins are built from the arcade layouts and tested by me on iPhone XR / MANIC EMU 2.0.2. If a button does something unexpected on a game you play, please open an issue and tell me the game.
 
-All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega or with Manic EMU. "Genesis" and "Mega Drive" are only used to say which system the skins are for.
+All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega, Manic EMU or Sony. "Genesis" and "Mega Drive", "Saturn", "Dreamcast", "PS1" are only used to say which system the skins are for.
 
 **⬇ Download the skins from the Releases page ⬇**
 
