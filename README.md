@@ -16,6 +16,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Dreamcast** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Dreamcast-FLEX)
 | **Saturn** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Saturn-Flex)
 | **PS1** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PS1-Flex)
+| **N64** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/N64-Flex)
 | All | [Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 ## Starter Packs (Nightfall Purple)
