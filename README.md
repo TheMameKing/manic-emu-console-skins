@@ -245,10 +245,6 @@ There are pictures, steps for installing several zips at once, and what to do if
 
 **Updating a skin you already have?** Manic won't replace an installed skin with a new copy of the same one. Delete the old skin in Manic first, then import the new one.
 
-## The 22 colorways
-
-Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, Ultraviolet, Rainbow Bright, Sakura, Emerald, Cyber Teal, Crimson Classic, Classic Cabinet, Nightfall Purple, Hot Pink, Plain Noir, Completely Rainbow, Whiskey, Gunmetal, Blood & Bone, plus **Soft Light** (off-white, no neon) and **Blackout** (dark body, dark buttons). All sets have all 22.
-
 ## Known issues
 
 - Flex skins draw each control as one piece, so buttons press down as a whole, well included.
