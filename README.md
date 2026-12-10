@@ -139,7 +139,7 @@ Things worth knowing:
 
 - **The menu button is the hamburger icon** (three lines). The flex button is the four arrows. They sit side by side, and both can be moved like any other control.
 - **Controls can overlap a little**, and you can stack them partly on top of each other. Each one still works.
-- **Overlap controls to make your own combo buttons.** A touch on a spot where two controls overlap presses both at once, so you can stack buttons and press the overlap for a grab, a throw or a special move. It is something I found by testing, not a documented Manic feature, so it could change in a future update. [CONFIRM: tested on [DEVICES]]
+- **Overlap controls to make your own combo buttons.** A touch on a spot where two controls overlap presses both at once, so you can stack buttons and press the overlap for a grab, a throw or a special move. It is something I found by testing, not a documented Manic feature, so it could change in a future update.
 - **You can shrink a control until it is barely visible** if it is in the way, and it still works. Shrink the buttons you don't use.
 - **The whole control presses down**, well included. Flex skins draw each control as one piece, so you won't see the cap sink into the well like on the normal skins.
 - **You can use your own photo as the background.** Tap the picture button in the editor. The menu has:
