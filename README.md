@@ -99,6 +99,9 @@ Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, 
 
 Skins where **you** decide where the controls go. Move them, resize them, shrink the ones you don't need, and Manic remembers your layout for each system. Made by the same author as the [Arcade Skins](https://github.com/TheMameKing/manic-emu-arcade-skins) and the [Console Skins](https://github.com/TheMameKing/manic-emu-console-skins), with the same 22 colorways.
 
+<img width="600" alt="Opacity" src="images/flex/GC2.png" />
+<img width="600" alt="before and after" src="images/flex/GC.png" />
+
 Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only, the Genesis one a D-pad only, and so on. These add the other control styles, plus more layouts, all 22 colorways, and a clean look: the stick is just the knob, so there is no well left behind when you move it. **MAME / arcade, Sega Genesis / Mega Drive, Dreamcast, Saturn, PlayStation (PS1), Nintendo 64 and PSP** are covered. More systems may come later.
 
 > **Experimental.** Tested by me on an iPhone XR and an iPad mini (5th generation) with Manic EMU 2.0.2. If something doesn't work on a game you play, please open an issue and tell me the game and your device.
