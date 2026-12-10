@@ -182,7 +182,7 @@ Anything you leave out of the name is the default:
 
 Examples:
 - `6-Button Genesis Flex D-Pad Zip - Part 1`: Genesis, D-pad.
-- `PS1 Flex Zip - Part 2`: PlayStation, 55% see-through.
+- `PS1 Flex Zip - Part 2`: PlayStation 1, 55% see-through.
 
 ### One skin for iPhone and iPad, or one device only?
 
