@@ -110,9 +110,6 @@ GameCube
 
 <img width="600" alt="Opacity" src="images/flex/GC2.png" />
 
-Genesis
-
-<img width="600" alt="before and after Genesis" src="images/flex/before-after.png" />
 
 GameCube
 
