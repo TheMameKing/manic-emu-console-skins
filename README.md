@@ -20,7 +20,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **GameCube** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/GameCube-Flex)
 | **PSP** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PSP-Flex)
 | **SNES** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SNES-Flex)
-| All | [Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
+| All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 ## Starter Packs (Nightfall Purple)
 
