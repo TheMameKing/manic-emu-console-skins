@@ -94,6 +94,14 @@ There are pictures, steps for installing several zips at once, and what to do if
 
 Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, Ultraviolet, Rainbow Bright, Sakura, Emerald, Cyber Teal, Crimson Classic, Classic Cabinet, Nightfall Purple, Hot Pink, Plain Noir, Completely Rainbow, Whiskey, Gunmetal, Blood & Bone, plus **Soft Light** (off-white, no neon) and **Blackout** (dark body, dark buttons). All sets have all 22.
 
+iPhone PS1 as example
+
+<img width="900" alt="Opacity" src="images/flex/PS1-iPhone-grid.png" />
+
+iPad PS1 as example
+
+<img width="900" alt="Opacity" src="images/flex/PS1-iPad-grid.png" />
+
 # Flex Skins for Manic EMU
 
 Skins where **you** decide where the controls go. Move them, resize them, shrink the ones you don't need, and Manic remembers your layout for each system.
