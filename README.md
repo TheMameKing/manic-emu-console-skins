@@ -136,15 +136,11 @@ Things worth knowing:
 
   Because the default is per system, all Flex skins on a system, including Manic's own, share the same background. That is the compromise that makes the background work with these skins (see the note for skin makers at the bottom of this page). 
 
-### Left-handed
-
-There are **Left-Handed** versions of the MAME / arcade skins (buttons on the left, stick or D-pad on the right). Dreamcast, Saturn, PS1, N64, Genesis and PSP have no left-handed version yet: move the controls where you want them.
 
 ## What's in the release
 
 | System | Controls |
 |---|---|
-| **MAME / arcade** | 4 Button and 6 Button, each with a **joystick** or a **D-pad**. **Twin Stick** (two sticks, no buttons). **Tate** 4 Button (joystick or D-pad) and Tate Twin Stick, for vertical arcade games. Also Left-Handed. |
 | **Sega Genesis / Mega Drive** | 6 Button, with a **joystick** or a **D-pad**. [3 Button too, if you include it] |
 | **Dreamcast** | Analog stick, D-pad, A B X Y, L R, Start. |
 | **Sega Saturn** | A B C X Y Z, L R, Start, with a **joystick** or a **D-pad** (Manic's own Saturn flex skin has a D-pad only). |
@@ -155,8 +151,8 @@ There are **Left-Handed** versions of the MAME / arcade skins (buttons on the le
 | **GameCube** | D-pad, Analog stick, C-stick, A B Y X, Z L R, Start. |
 
 - **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
-- **Tate** skins have a tall game screen (3:4) so vertical arcade games fill it instead of sitting small in the middle.
-- Every MAME and Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
+
+- Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
 - The Dreamcast, Saturn, PS1, N64 and PSP skins have a **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
 - All skins have an iPhone and an iPad layout in the same file, portrait and landscape.
 
