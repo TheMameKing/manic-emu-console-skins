@@ -6,7 +6,6 @@ For full non-cropped photos go to my [DeltaStyles](https://deltastyles.com/user/
 
 Looking for MAME / arcade skins? They live in the [arcade skins repo](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
-> **Experimental.** These skins are built from the arcade layouts and tested by me on iPhone XR / MANIC EMU 2.0.2. If a button does something unexpected on a game you play, please open an issue and tell me the game.
 
 All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega, Manic EMU or Sony. "Genesis" and "Mega Drive", "Saturn", "Dreamcast", "PS1" are only used to say which system the skins are for.
 
@@ -95,18 +94,18 @@ There are pictures, steps for installing several zips at once, and what to do if
 
 Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, Ultraviolet, Rainbow Bright, Sakura, Emerald, Cyber Teal, Crimson Classic, Classic Cabinet, Nightfall Purple, Hot Pink, Plain Noir, Completely Rainbow, Whiskey, Gunmetal, Blood & Bone, plus **Soft Light** (off-white, no neon) and **Blackout** (dark body, dark buttons). All sets have all 22.
 
- Flex Skins for Manic EMU
+# Flex Skins for Manic EMU
 
-Skins where **you** decide where the controls go. Move them, resize them, shrink the ones you don't need, and Manic remembers your layout for each system. Made by the same author as the [Arcade Skins](https://github.com/TheMameKing/manic-emu-arcade-skins) and the [Console Skins](https://github.com/TheMameKing/manic-emu-console-skins), with the same 22 colorways.
+Skins where **you** decide where the controls go. Move them, resize them, shrink the ones you don't need, and Manic remembers your layout for each system.
 
 <img width="600" alt="Opacity" src="images/flex/GC2.png" />
+<img width="600" alt="before and after Genesis" src="images/flex/before-after.png" />
+
 <img width="600" alt="before and after" src="images/flex/GC.png" />
 
-Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only, the Genesis one a D-pad only, and so on. These add the other control styles, plus more layouts, all 22 colorways, and a clean look: the stick is just the knob, so there is no well left behind when you move it. **MAME / arcade, Sega Genesis / Mega Drive, Dreamcast, Saturn, PlayStation (PS1), Nintendo 64 and PSP** are covered. More systems may come later.
 
 > **Experimental.** Tested by me on an iPhone XR and an iPad mini (5th generation) with Manic EMU 2.0.2. If something doesn't work on a game you play, please open an issue and tell me the game and your device.
 
-All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Manic EMU, Sega, Sony or Nintendo. System names are only used to say which system the skins are for.
 
 ** Download the skins from the Releases page above **
 
@@ -135,7 +134,7 @@ Things worth knowing:
   - Three settings to choose how widely the picture applies: **all systems**, **this system only**, or **this game only**. The default is **this system**.
   - **Remove background**.
 
-  Because the default is per system, all Flex skins on a system, including Manic's own, share the same background. That is the compromise that makes the background work with these skins (see the note for skin makers at the bottom of this page). [CONFIRM: whether picking "this game only" works with these skins.]
+  Because the default is per system, all Flex skins on a system, including Manic's own, share the same background. That is the compromise that makes the background work with these skins (see the note for skin makers at the bottom of this page). 
 
 ### Left-handed
 
@@ -152,6 +151,8 @@ There are **Left-Handed** versions of the MAME / arcade skins (buttons on the le
 | **PlayStation (PS1)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button that switches Controller Mode (analog / digital). |
 | **Nintendo 64** | Analog stick, D-pad, A B Z, L R, Start, and the four **C buttons** as one moveable cluster. |
 | **PSP** | Analog stick, D-pad, circle / cross / triangle / square, L R, Select, Start. |
+| **SNES** | D-pad A B Y X, L R, Start, Select. |
+| **GameCube** | D-pad, Analog stick, C-stick, A B Y X, Z L R, Start. |
 
 - **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
 - **Tate** skins have a tall game screen (3:4) so vertical arcade games fill it instead of sitting small in the middle.
@@ -163,7 +164,7 @@ There are **Left-Handed** versions of the MAME / arcade skins (buttons on the le
 
 Zip names follow this pattern:
 
-`[Tate ][4-Button | 6-Button | Twin Stick][ Genesis] Flex [D-Pad] [Left-Handed] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
+`[ 3-Button, 6-Button [ Genesis] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
 
 and, for the other systems:
 
@@ -179,30 +180,25 @@ Anything you leave out of the name is the default:
 | `D-Pad` | D-pad instead of a joystick (MAME, Genesis, Saturn) |
 | `Solid` | Controls at full opacity. Easier to see if you have trouble with the dim ones. |
 | `Invisible` | Controls at 30%. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
-| `Tate` | Tall screen for vertical games |
-| `Genesis`, `Saturn`, `Dreamcast`, `PS1`, `N64`, `PSP` | The system (no system name means MAME / arcade) |
-| `Left-Handed` | Buttons on the left, stick or D-pad on the right (MAME) |
-| `iPhone Only` or `iPad Only` | A one-device copy, see below (MAME and Genesis only) |
+| `Genesis`, `Saturn`, `Dreamcast`, `PS1`, `N64`, `PSP`, `etc...` | The system |
+| `iPhone Only` or `iPad Only` | A one-device copy, see below (Genesis only) |
 | `Part 1 / 2 / 3` | The 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout. |
 
 Examples:
-- `6-Button Flex Zip - Part 1`: MAME, joystick, 6 buttons, iPhone and iPad.
 - `6-Button Genesis Flex D-Pad Zip - Part 1`: Genesis, D-pad.
-- `Tate Twin Stick Flex Solid Zip - Part 3`: vertical games, two sticks, full opacity.
 - `PS1 Flex Zip - Part 2`: PlayStation, 55% see-through.
 
 ### One skin for iPhone and iPad, or one device only?
 
 The normal zips carry **both an iPhone and an iPad layout in the same skin**. Manic picks the right one for your device, so you grab one set and you are done.
 
-The MAME and Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout, 55% opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
+The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout, 55% opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
 
 ### How many skins
 
 | Set | Skins | Zips |
 |---|---|---|
-| MAME / arcade and Genesis (right-handed) | 1,320 | 180 |
-| MAME / arcade Left-Handed | 528 | 72 |
+| Genesis | 132 | 18 |
 | Dreamcast | 66 | 9 |
 | Saturn (joystick and D-pad) | 132 | 18 |
 | PS1 | 66 | 9 |
@@ -210,7 +206,7 @@ The MAME and Genesis `iPhone Only` and `iPad Only` zips are backups with a singl
 | PSP | 66 | 9 |
 | GameCube | 66 | 9 |
 | SNES | 66 | 9 |
-| **Total** | **2,376** | **324** |
+| **Total** | *594* | **90** |
 
 
 ## Installing from GitHub
