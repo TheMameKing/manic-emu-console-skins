@@ -2,6 +2,8 @@
 
 Controller skins for **console games** in Manic EMU, made by the same author as the [Arcade Skins for Manic EMU](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
+For full non-cropped photos go to my [DeltaStyles](https://deltastyles.com/user/3027-TheMameKing)
+
 Looking for MAME / arcade skins? They live in the [arcade skins repo](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
 > **Experimental.** These skins are built from the arcade layouts and tested by me on iPhone XR / MANIC EMU 2.0.2. If a button does something unexpected on a game you play, please open an issue and tell me the game.
