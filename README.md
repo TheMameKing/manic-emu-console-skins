@@ -106,8 +106,15 @@ iPad PS1 as example
 
 Skins where **you** decide where the controls go. Move them, resize them, shrink the ones you don't need, and Manic remembers your layout for each system.
 
+GameCube
+
 <img width="600" alt="Opacity" src="images/flex/GC2.png" />
+
+Genesis
+
 <img width="600" alt="before and after Genesis" src="images/flex/before-after.png" />
+
+GameCube
 
 <img width="600" alt="before and after" src="images/flex/GC.png" />
 
@@ -219,6 +226,18 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 2. In the Files app, **press and hold** the zip, tap **Share**, then choose **Manic EMU**.
 3. The **ZIP File Handling** screen appears. **Tap the zip so the red check mark is on**, then tap **Confirm**. The check mark is what unzips the skins. If you skip it, Manic imports the zip as a game instead of as skins.
 4. In Manic EMU, assign a Flex skin to your games.
+
+HOW TO INSTALL (in Manic's in-app browser)
+1. Open this page in Manic EMU's DeltaStyles browser (Assign Skin > New Skin > Visit DeltaStyles) and tap the zip you want.
+2. On the ZIP File Handling screen, tap the zip so it has the red check mark.
+3. Tap Confirm, then assign the skin to your arcade games in the menu.
+The check mark is what unzips the skins. Without it, Manic imports the zip as a game.
+
+ OTHER WAYS TO INSTALL
+- Files app: press and hold the zip, tap Share, choose Manic EMU, then follow steps 2 and 3 above.
+- Several zips at once: on the games list, tap the middle button at the bottom (Import), tap Files, select the zips, tap Open, and tap each zip on the ZIP File Handling screen so it has the red check mark, then Confirm.
+- Imported it wrong? The zip is in the games list and in the Datas folder under Manic EMU in the Files app. Delete it from either.
+You can also go here for a visual step-by-step [arcade-skins](https://github.com/TheMameKing/manic-emu-arcade-skins)
 
 There are pictures, steps for installing several zips at once, and what to do if you imported a zip as a game by mistake in the [arcade repo's install guide](https://github.com/TheMameKing/manic-emu-arcade-skins#installing-from-github). The steps are the same.
 
