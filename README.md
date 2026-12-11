@@ -22,6 +22,9 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **PSP** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PSP-Flex)
 | **SNES** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SNES-Flex)
 | **NES** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/NES-Flex)
+| **Gameboy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Flex)
+| **Gameboy Color** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Color-Flex)
+| **Gameboy Advance** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Advance-Flex)
 | All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 ## Starter Packs (Nightfall Purple)
@@ -162,6 +165,9 @@ Things worth knowing:
 | **PSP** | Analog stick, D-pad, circle / cross / triangle / square, L R, Select, Start. |
 | **SNES** | D-pad A B Y X, L R, Start, Select. |
 | **GameCube** | D-pad, Analog stick, C-stick, A B Y X, Z L R, Start. |
+| **Gameboy** | D-pad, A B, Start, Select. |
+| **Gameboy Color** | D-pad, A B, Start, Select. |
+| **Gameboy Advance** | D-pad, A B, L R, Start, Select. |
 
 - **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
 
@@ -215,7 +221,11 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | PSP | 66 | 9 |
 | GameCube | 66 | 9 |
 | SNES | 66 | 9 |
-| **Total** | *594* | **90** |
+| NES | 66 | 9 |
+| GB | 66 | 9 |
+| GBC | 66 | 9 |
+| GBA | 66 | 9 |
+| **Total** | *924* | **126** |
 
 
 ## Installing from GitHub
