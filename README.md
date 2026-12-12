@@ -38,7 +38,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 HOW TO INSTALL (in Manic's in-app browser)
 1. Open this page in Manic EMU's DeltaStyles browser (Assign Skin > New Skin > Visit DeltaStyles) and tap the zip you want.
 2. On the ZIP File Handling screen, tap the zip so it has the red check mark.
-3. Tap Confirm, then assign the skin to your arcade games in the menu.
+3. Tap Confirm, then assign the skin to your game in the menu.
 The check mark is what unzips the skins. Without it, Manic imports the zip as a game.
  
  OTHER WAYS TO INSTALL
@@ -47,7 +47,7 @@ The check mark is what unzips the skins. Without it, Manic imports the zip as a 
 
 - Imported it wrong? The zip is in the games list and in the Datas folder under Manic EMU in the Files app. Delete it from either.
 
-There are pictures, steps for installing several zips at once, and what to do if you imported a zip as a game by mistake in the [arcade repo's install guide](https://github.com/TheMameKing/manic-emu-arcade-skins#installing-from-github). The steps are the same.
+There are pictures, steps for installing several zips at once, and what to do if you imported a zip as a game by mistake in the [arcade repo's install guide](https://github.com/TheMameKing/manic-emu-arcade-skins#installing-from-github). The steps are the same. I'll add the photos over to this page soon.
 
 **Prefer to install single skins?** Tap the zip in Files to unzip it, then tap a `.manicskin` file. It opens in Manic EMU and imports right away.
 
@@ -80,8 +80,8 @@ Not sure where to start? Each Starter Pack is one zip with every layout of a set
 
 The same layouts and 22 colorways as the arcade skins, with the buttons wired to the Genesis pad: **A, B, C** on the 3-button skins, and **X, Y, Z over A, B, C** on the 6-button skins, like a real 6-button Genesis controller. Each skin has the joystick or D-pad, the Start button, and the same Save / Load / Fast-Forward buttons as the arcade skins.
 
-- **3 Button**: A B C, for the standard 3-button pad.
-- **6 Button**: X Y Z on the top row, A B C on the bottom row. Use this for fighting games such as Street Fighter II and Mortal Kombat.
+- **3-Button**: A B C, for the standard 3-button pad.
+- **6-Button**: X Y Z on the top row, A B C on the bottom row. Use this for fighting games such as Street Fighter II and Mortal Kombat.
 - **Joystick or D-pad**: the same two control styles as the arcade skins. Genesis games were made for a D-pad, so the D-pad skins are the closest to the original controller.
 - **Original (notch)** and **Dynamic Island** versions, each with **Normal** and **Full Screen** looks. If your iPhone has a Dynamic Island, use the Dynamic Island skins so the controls stay clear of it. If it has an older notch or no island, use the Original ones.
 - **Right-handed and Left-handed** versions (see below).
@@ -112,8 +112,8 @@ Zip names follow this pattern:
 
 | Skin | Layout (left to right) |
 |---|---|
-| **6 Button** | top row **X Y Z**, bottom row **A B C** |
-| **3 Button** | **A B C** |
+| **6-Button** | top row **X Y Z**, bottom row **A B C** |
+| **3-Button** | **A B C** |
 
 The buttons follow the real Genesis pad, so a game's own button names (A, B, C, X, Y, Z) match what is on the skin.
 
@@ -121,9 +121,9 @@ The buttons follow the real Genesis pad, so a game's own button names (A, B, C, 
 
 On a left-handed skin the buttons are on the left side of the screen and the stick or D-pad is on the right. There are two versions, so you can pick the one that feels right for your hand. They have different names, so you can install both and switch between them.
 
-| Version | 6 Button reads (left to right) | 3 Button reads | Best for |
+| Version | 6-Button reads (left to right) | 3-Button reads | Best for |
 |---|---|---|---|
-| **Left-Handed** | Z Y X / C B A | C B A | Players who want the first button (A, or X on 6 Button) nearest the middle of the screen, under the index finger, like the arcade left-handed skins |
+| **Left-Handed** | Z Y X / C B A | C B A | Players who want the first button (A, or X on 6-Button) nearest the middle of the screen, under the index finger, like the arcade left-handed skins |
 | **Left-Handed Pad Order** | X Y Z / A B C | A B C | Players who want the letters in the same order as a real Genesis pad |
 
 Not sure which? Try both and keep the one that feels better. If you're left-handed, I'd love to hear which one you prefer.
@@ -179,25 +179,25 @@ Things worth knowing:
 
 | System | Controls |
 |---|---|
-| **Sega Genesis / Mega Drive** | 6 Button, with a **joystick** or a **D-pad**. |
+| **Sega Genesis / Mega Drive** | 3 or 6 Button, with a **joystick** or a **D-pad**. |
 | **Dreamcast** | Analog stick, D-pad, A B X Y, L R, Start. |
 | **Sega Saturn** | A B C X Y Z, L R, Start, with a **joystick** or a **D-pad** (Manic's own Saturn flex skin has a D-pad only). |
 | **PlayStation (PS1)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button that switches Controller Mode (analog / digital). |
 | **Nintendo 64** | Analog stick, D-pad, A B Z, L R, Start, and the four **C buttons** as one moveable cluster. |
 | **PSP** | Analog stick, D-pad, circle / cross / triangle / square, L R, Select, Start. |
 | **SNES** | D-pad A B Y X, L R, Start, Select. |
-| **NES** | D-Pad A B, Start, Select. |
+| **NES** | D-pad A B, Start, Select. |
 | **GameCube** | D-pad, Analog stick, C-stick, A B Y X, Z L R, Start. |
 | **Gameboy** | D-pad, A B, Start, Select. |
 | **Gameboy Color** | D-pad, A B, Start, Select. |
 | **Gameboy Advance** | D-pad, A B, L R, Start, Select. |
 | **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, Swap screen button, both screens (the lower one stays touchable). |
 
-- **6 Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 game too: just shrink the ones you don't need.
+- **6-Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6-Button skin covers a 3-button game too: just shrink the ones you don't need.
 
 - Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
 - All Skins have **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
-- - A GB skin also runs on Game Boy Color games, and a GBC skin on Game Boy games, but the custom background only works on the system a skin was made for. So there is one set for each. Pick the one that matches your game. GB and GBC skins do not work on Game Boy Advance games: the GBA has its own set, with L and R buttons.
+- A GB skin also runs on Game Boy Color games, and a GBC skin on Game Boy games, but the custom background only works on the system a skin was made for. So there is one set for each. Pick the one that matches your game. GB and GBC skins do not work on Game Boy Advance games: the GBA has its own set, with L and R buttons.
 - The **SNES** skins have a D-pad only, like Manic's own SNES Flex skin. If you would like a joystick version, like the Genesis and Saturn ones, let me know and I can make one.
  - The **DS** skins also have a **SWAP** button that swaps the two screens (the same as the Swap Screens setting), so you can make either screen big and flip them instantly. There are two sets: **D-pad** and **Joystick**.
 - All skins have an iPhone and an iPad layout in the same file, portrait and landscape.
@@ -218,10 +218,10 @@ Anything you leave out of the name is the default:
 
 | In the name | What it means |
 |---|---|
-| nothing after `Flex` | Joystick (or the system's normal controls), 55% see-through, works on **iPhone and iPad** |
+| nothing after `Flex` | Joystick (or the system's normal controls), Alpha .55 see-through, works on **iPhone and iPad** |
 | `D-Pad` | D-pad instead of a joystick (MAME, Genesis, Saturn) |
-| `Solid` | Controls at full opacity. Easier to see if you have trouble with the dim ones. |
-| `Invisible` | Controls at 30%. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
+| `Solid` | Controls at Alpha 1. Easier to see if you have trouble with the dim ones. |
+| `Invisible` | Controls at Alpha .30. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
 | `Joystick` | DS only: the joystick set. The DS zips without it have the D-pad. |
 | `Genesis`, `Saturn`, `Dreamcast`, `PS1`, `N64`, `PSP`, `etc...` | The system |
 | `iPhone Only` or `iPad Only` | A one-device copy, see below (Genesis only) |
@@ -229,13 +229,13 @@ Anything you leave out of the name is the default:
 
 Examples:
 - `6-Button Genesis Flex D-Pad Zip - Part 1`: Genesis, D-pad.
-- `PS1 Flex Zip - Part 2`: PlayStation 1, 55% see-through.
+- `PS1 Flex Zip - Part 2`: PlayStation 1, standard opacity.
 
 ### One skin for iPhone and iPad, or one device only?
 
 The normal zips carry **both an iPhone and an iPad layout in the same skin**. Manic picks the right one for your device, so you grab one set and you are done.
 
-The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout, 55% opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
+The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout, standard opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
 
 ### How many skins
 
