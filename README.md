@@ -28,6 +28,45 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex)
 | All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
+## Installing from GitHub
+
+1. Download the zips you want.
+2. In the Files app, **press and hold** the zip, tap **Share**, then choose **Manic EMU**.
+3. The **ZIP File Handling** screen appears. **Tap the zip so the red check mark is on**, then tap **Confirm**. The check mark is what unzips the skins. If you skip it, Manic imports the zip as a game instead of as skins.
+4. In Manic EMU, assign the skin to your game.
+
+HOW TO INSTALL (in Manic's in-app browser)
+1. Open this page in Manic EMU's DeltaStyles browser (Assign Skin > New Skin > Visit DeltaStyles) and tap the zip you want.
+2. On the ZIP File Handling screen, tap the zip so it has the red check mark.
+3. Tap Confirm, then assign the skin to your arcade games in the menu.
+The check mark is what unzips the skins. Without it, Manic imports the zip as a game.
+ 
+ OTHER WAYS TO INSTALL
+ 
+- Several zips at once: on the games list, tap the middle button at the bottom (Import), tap Files, select the zips, tap Open, and tap each zip on the ZIP File Handling screen so it has the red check mark, then Confirm.
+
+- Imported it wrong? The zip is in the games list and in the Datas folder under Manic EMU in the Files app. Delete it from either.
+
+There are pictures, steps for installing several zips at once, and what to do if you imported a zip as a game by mistake in the [arcade repo's install guide](https://github.com/TheMameKing/manic-emu-arcade-skins#installing-from-github). The steps are the same.
+
+**Prefer to install single skins?** Tap the zip in Files to unzip it, then tap a `.manicskin` file. It opens in Manic EMU and imports right away.
+
+**Updating a skin you already have?** Manic won't replace an installed skin with a new copy of the same one. Delete the old skin in Manic first, then import the new one.
+
+
+## The 22 colorways
+
+Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, Ultraviolet, Rainbow Bright, Sakura, Emerald, Cyber Teal, Crimson Classic, Classic Cabinet, Nightfall Purple, Hot Pink, Plain Noir, Completely Rainbow, Whiskey, Gunmetal, Blood & Bone, plus **Soft Light** (off-white, no neon) and **Blackout** (dark body, dark buttons). All sets have all 22.
+
+iPhone PS1 Flex as example
+
+<img width="900" alt="Opacity" src="images/flex/PS1-iPhone-grid.png" />
+
+iPad PS1 Flex as example
+
+<img width="900" alt="Opacity" src="images/flex/PS1-iPad-grid.png" />
+
+
 ## Starter Packs (Nightfall Purple)
 
 Not sure where to start? Each Starter Pack is one zip with every layout of a set in my flagship color, Nightfall Purple. They are copies of the same skins in the full sets, so nothing changes if you add a full set later. [Starter Packs](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
@@ -83,29 +122,6 @@ On a left-handed skin the buttons are on the left side of the screen and the sti
 | **Left-Handed Pad Order** | X Y Z / A B C | A B C | Players who want the letters in the same order as a real Genesis pad |
 
 Not sure which? Try both and keep the one that feels better. If you're left-handed, I'd love to hear which one you prefer.
-
-## Installing from GitHub
-
-1. Download the zips you want.
-2. In the Files app, **press and hold** the zip, tap **Share**, then choose **Manic EMU**.
-3. The **ZIP File Handling** screen appears. **Tap the zip so the red check mark is on**, then tap **Confirm**. The check mark is what unzips the skins. If you skip it, Manic imports the zip as a game instead of as skins.
-4. In Manic EMU, assign the skin to your Genesis / Mega Drive games.
-
-There are pictures, steps for installing several zips at once, and what to do if you imported a zip as a game by mistake in the [arcade repo's install guide](https://github.com/TheMameKing/manic-emu-arcade-skins#installing-from-github). The steps are the same.
-
-**Prefer to install single skins?** Tap the zip in Files to unzip it, then tap a `.manicskin` file. It opens in Manic EMU and imports right away.
-
-## The 22 colorways
-
-Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, Ultraviolet, Rainbow Bright, Sakura, Emerald, Cyber Teal, Crimson Classic, Classic Cabinet, Nightfall Purple, Hot Pink, Plain Noir, Completely Rainbow, Whiskey, Gunmetal, Blood & Bone, plus **Soft Light** (off-white, no neon) and **Blackout** (dark body, dark buttons). All sets have all 22.
-
-iPhone PS1 as example
-
-<img width="900" alt="Opacity" src="images/flex/PS1-iPhone-grid.png" />
-
-iPad PS1 as example
-
-<img width="900" alt="Opacity" src="images/flex/PS1-iPad-grid.png" />
 
 # Flex Skins for Manic EMU
 
@@ -172,10 +188,10 @@ Things worth knowing:
 | **Gameboy Advance** | D-pad, A B, L R, Start, Select. |
 | **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, Swap screen button, both screens (the lower one stays touchable). |
 
-- **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
+- **6 Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 game too: just shrink the ones you don't need.
 
 - Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
-- All Skins **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
+- All Skins have **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
 - - A GB skin also runs on Game Boy Color games, and a GBC skin on Game Boy games, but the custom background only works on the system a skin was made for. So there is one set for each. Pick the one that matches your game. GB and GBC skins do not work on Game Boy Advance games: the GBA has its own set, with L and R buttons.
 - The **SNES** skins have a D-pad only, like Manic's own SNES Flex skin. If you would like a joystick version, like the Genesis and Saturn ones, let me know and I can make one.
  - The **DS** skins also have a **SWAP** button that swaps the two screens (the same as the Swap Screens setting), so you can make either screen big and flip them instantly. There are two sets: **D-pad** and **Joystick**.
@@ -189,7 +205,7 @@ Zip names follow this pattern:
 
 and, for the other systems:
 
-`[Dreamcast | PS1 | N64 | PSP] Flex [Solid | Invisible] Zip - Part [1, 2 or 3]`
+`[Dreamcast | PS1 | N64 | etc.. ] Flex [Solid | Invisible] Zip - Part [1, 2 or 3]`
 
 `6-Button Saturn Flex [D-Pad] [Solid | Invisible] Zip - Part [1, 2 or 3]`
 
@@ -235,37 +251,11 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | DS (D-pad and joystick) | 132 | 18 |
 | **Total** | **1,056** | **144** |
 
-
-## Installing from GitHub
-
-1. Download the zips you want.
-2. In the Files app, **press and hold** the zip, tap **Share**, then choose **Manic EMU**.
-3. The **ZIP File Handling** screen appears. **Tap the zip so the red check mark is on**, then tap **Confirm**. The check mark is what unzips the skins. If you skip it, Manic imports the zip as a game instead of as skins.
-4. In Manic EMU, assign a Flex skin to your games.
-
-HOW TO INSTALL (in Manic's in-app browser)
-1. Open this page in Manic EMU's DeltaStyles browser (Assign Skin > New Skin > Visit DeltaStyles) and tap the zip you want.
-2. On the ZIP File Handling screen, tap the zip so it has the red check mark.
-3. Tap Confirm, then assign the skin to your arcade games in the menu.
-The check mark is what unzips the skins. Without it, Manic imports the zip as a game.
-
- OTHER WAYS TO INSTALL
-- Files app: press and hold the zip, tap Share, choose Manic EMU, then follow steps 2 and 3 above.
-- Several zips at once: on the games list, tap the middle button at the bottom (Import), tap Files, select the zips, tap Open, and tap each zip on the ZIP File Handling screen so it has the red check mark, then Confirm.
-- Imported it wrong? The zip is in the games list and in the Datas folder under Manic EMU in the Files app. Delete it from either.
-You can also go here for a visual step-by-step [arcade-skins](https://github.com/TheMameKing/manic-emu-arcade-skins)
-
-There are pictures, steps for installing several zips at once, and what to do if you imported a zip as a game by mistake in the [arcade repo's install guide](https://github.com/TheMameKing/manic-emu-arcade-skins#installing-from-github). The steps are the same.
-
-**Prefer to install single skins?** Tap the zip in Files to unzip it, then tap a `.manicskin` file. It opens in Manic EMU and imports right away.
-
-**Updating a skin you already have?** Manic won't replace an installed skin with a new copy of the same one. Delete the old skin in Manic first, then import the new one.
-
 ## Known issues
 
 - Flex skins draw each control as one piece, so buttons press down as a whole, well included.
 - Some controls in Manic's own layouts touch or overlap a little (for example the four face buttons on PSP). The skins keep Manic's positions, so a press right at the corner between two buttons may press both.
-- On the DS screens the shrunken screens show a black bar straight across towards the big screen
+- On the DS screens the shrunken screens show a black bar straight across the screen horizontally in portrait, and vertically in landscape.
   
 
 ## Making your own console version of a skin
