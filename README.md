@@ -25,7 +25,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Gameboy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Flex)
 | **Gameboy Color** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Color-Flex)
 | **Gameboy Advance** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Advance-Flex)
-| **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex)
+| **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex) (D-pad and Joystick)
 | All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 ## Starter Packs (Nightfall Purple)
@@ -169,11 +169,15 @@ Things worth knowing:
 | **Gameboy** | D-pad, A B, Start, Select. |
 | **Gameboy Color** | D-pad, A B, Start, Select. |
 | **Gameboy Advance** | D-pad, A B, L R, Start, Select. |
+| **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, Swap screen button, both screens (the lower one stays touchable). |
 
 - **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
 
 - Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
 - The Dreamcast, Saturn, PS1, N64 and PSP skins have a **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
+- - A GB skin also runs on Game Boy Color games, and a GBC skin on Game Boy games, but the custom background only works on the system a skin was made for. So there is one set for each. Pick the one that matches your game. GB and GBC skins do not work on Game Boy Advance games: the GBA has its own set, with L and R buttons.
+- The **SNES** skins have a D-pad only, like Manic's own SNES Flex skin. If you would like a joystick version, like the Genesis and Saturn ones, let me know and I can make one.
+ - The **DS** skins also have a **SWAP** button that swaps the two screens (the same as the Swap Screens setting), so you can make either screen big and flip them instantly. There are two sets: **D-pad** and **Joystick**.
 - All skins have an iPhone and an iPad layout in the same file, portrait and landscape.
 
 ## Which zip do I need?
@@ -196,6 +200,7 @@ Anything you leave out of the name is the default:
 | `D-Pad` | D-pad instead of a joystick (MAME, Genesis, Saturn) |
 | `Solid` | Controls at full opacity. Easier to see if you have trouble with the dim ones. |
 | `Invisible` | Controls at 30%. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
+| `Joystick` | DS only: the joystick set. The DS zips without it have the D-pad. |
 | `Genesis`, `Saturn`, `Dreamcast`, `PS1`, `N64`, `PSP`, `etc...` | The system |
 | `iPhone Only` or `iPad Only` | A one-device copy, see below (Genesis only) |
 | `Part 1 / 2 / 3` | The 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout. |
@@ -226,7 +231,8 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | GB | 66 | 9 |
 | GBC | 66 | 9 |
 | GBA | 66 | 9 |
-| **Total** | *924* | **126** |
+| DS (D-pad and joystick) | 132 | 18 |
+| **Total** | **1,056** | **144** |
 
 
 ## Installing from GitHub
@@ -259,7 +265,7 @@ There are pictures, steps for installing several zips at once, and what to do if
 - Flex skins draw each control as one piece, so buttons press down as a whole, well included.
 - Dreamcast, Saturn, PS1, N64 and PSP have no Left-Handed version yet.
 - Some controls in Manic's own layouts touch or overlap a little (for example the four face buttons on PSP). The skins keep Manic's positions, so a press right at the corner between two buttons may press both.
-
+- On the DS screens the shrunken screens show a black bar straight across towards the big screen
   
 
 ## Making your own console version of a skin
