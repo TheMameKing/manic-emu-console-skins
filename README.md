@@ -22,9 +22,9 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **PSP** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PSP-Flex)
 | **SNES** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SNES-Flex)
 | **NES** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/NES-Flex)
-| **Gameboy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Flex)
-| **Gameboy Color** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Color-Flex)
-| **Gameboy Advance** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Advance-Flex)
+| **Game Boy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Flex)
+| **Game Boy Color** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Color-Flex)
+| **Game Boy Advance** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Advance-Flex)
 | **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex)
 | All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
@@ -206,7 +206,7 @@ Things worth knowing:
 
 Zip names follow this pattern:
 
-`[ 3-Button, 6-Button [ Genesis] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
+`[ 3-Button, 6-Button [Genesis] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
 
 and, for the other systems:
 
@@ -218,12 +218,12 @@ Anything you leave out of the name is the default:
 
 | In the name | What it means |
 |---|---|
-| nothing after `Flex` | Joystick (or the system's normal controls), Alpha .55 see-through, works on **iPhone and iPad** |
+| nothing after `Flex` | Joystick (or the system's normal controls), Alpha .55 (55% opaque) |
 | `D-Pad` | D-pad instead of a joystick (MAME, Genesis, Saturn) |
-| `Solid` | Controls at Alpha 1. Easier to see if you have trouble with the dim ones. |
-| `Invisible` | Controls at Alpha .30. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
+| `Solid` | Controls at Alpha 1 (100% opaque). Easier to see if you have trouble with the dim ones. |
+| `Invisible` | Controls at Alpha .30 (30% Opaque). Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
 | `Joystick` | DS only: the joystick set. The DS zips without it have the D-pad. |
-| `Genesis`, `Saturn`, `Dreamcast`, `PS1`, `N64`, `PSP`, `etc...` | The system |
+| `Genesis`, `Saturn`, `Dreamcast`, `PS1`, `N64`, `PSP`, `etc.` | The system |
 | `iPhone Only` or `iPad Only` | A one-device copy, see below (Genesis only) |
 | `Part 1 / 2 / 3` | The 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout. |
 
@@ -241,7 +241,7 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 
 | Set | Skins | Zips |
 |---|---|---|
-| Genesis | 132 | 18 |
+| Genesis | 264 | 36 |
 | Dreamcast | 66 | 9 |
 | Saturn (joystick and D-pad) | 132 | 18 |
 | PS1 | 66 | 9 |
@@ -254,7 +254,7 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | GBC | 66 | 9 |
 | GBA | 66 | 9 |
 | DS (D-pad and joystick) | 132 | 18 |
-| **Total** | **1,056** | **144** |
+| **Total** | **1,188** | **162** |
 
 ## Known issues
 
