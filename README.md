@@ -158,13 +158,14 @@ Things worth knowing:
 
 | System | Controls |
 |---|---|
-| **Sega Genesis / Mega Drive** | 6 Button, with a **joystick** or a **D-pad**. [3 Button too, if you include it] |
+| **Sega Genesis / Mega Drive** | 6 Button, with a **joystick** or a **D-pad**. |
 | **Dreamcast** | Analog stick, D-pad, A B X Y, L R, Start. |
 | **Sega Saturn** | A B C X Y Z, L R, Start, with a **joystick** or a **D-pad** (Manic's own Saturn flex skin has a D-pad only). |
 | **PlayStation (PS1)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button that switches Controller Mode (analog / digital). |
 | **Nintendo 64** | Analog stick, D-pad, A B Z, L R, Start, and the four **C buttons** as one moveable cluster. |
 | **PSP** | Analog stick, D-pad, circle / cross / triangle / square, L R, Select, Start. |
 | **SNES** | D-pad A B Y X, L R, Start, Select. |
+| **NES** | D-Pad A B, Start, Select. |
 | **GameCube** | D-pad, Analog stick, C-stick, A B Y X, Z L R, Start. |
 | **Gameboy** | D-pad, A B, Start, Select. |
 | **Gameboy Color** | D-pad, A B, Start, Select. |
@@ -174,7 +175,7 @@ Things worth knowing:
 - **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
 
 - Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
-- The Dreamcast, Saturn, PS1, N64 and PSP skins have a **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
+- All Skins **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
 - - A GB skin also runs on Game Boy Color games, and a GBC skin on Game Boy games, but the custom background only works on the system a skin was made for. So there is one set for each. Pick the one that matches your game. GB and GBC skins do not work on Game Boy Advance games: the GBA has its own set, with L and R buttons.
 - The **SNES** skins have a D-pad only, like Manic's own SNES Flex skin. If you would like a joystick version, like the Genesis and Saturn ones, let me know and I can make one.
  - The **DS** skins also have a **SWAP** button that swaps the two screens (the same as the Swap Screens setting), so you can make either screen big and flip them instantly. There are two sets: **D-pad** and **Joystick**.
@@ -263,7 +264,6 @@ There are pictures, steps for installing several zips at once, and what to do if
 ## Known issues
 
 - Flex skins draw each control as one piece, so buttons press down as a whole, well included.
-- Dreamcast, Saturn, PS1, N64 and PSP have no Left-Handed version yet.
 - Some controls in Manic's own layouts touch or overlap a little (for example the four face buttons on PSP). The skins keep Manic's positions, so a press right at the corner between two buttons may press both.
 - On the DS screens the shrunken screens show a black bar straight across towards the big screen
   
