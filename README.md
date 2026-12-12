@@ -179,7 +179,7 @@ Things worth knowing:
 
 | System | Controls |
 |---|---|
-| **Sega Genesis / Mega Drive** | 3 or 6 Button, with a **joystick** or a **D-pad**. |
+| **Sega Genesis / Mega Drive** | 3 or 6 Button, with a **joystick** or a **D-pad** and Select and Start. |
 | **Dreamcast** | Analog stick, D-pad, A B X Y, L R, Start. |
 | **Sega Saturn** | A B C X Y Z, L R, Start, with a **joystick** or a **D-pad** (Manic's own Saturn flex skin has a D-pad only). |
 | **PlayStation (PS1)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button that switches Controller Mode (analog / digital). |
@@ -188,9 +188,9 @@ Things worth knowing:
 | **SNES** | D-pad A B Y X, L R, Start, Select. |
 | **NES** | D-pad A B, Start, Select. |
 | **GameCube** | D-pad, Analog stick, C-stick, A B Y X, Z L R, Start. |
-| **Gameboy** | D-pad, A B, Start, Select. |
-| **Gameboy Color** | D-pad, A B, Start, Select. |
-| **Gameboy Advance** | D-pad, A B, L R, Start, Select. |
+| **Game Boy** | D-pad, A B, Start, Select. |
+| **Game Boy Color** | D-pad, A B, Start, Select. |
+| **Game Boy Advance** | D-pad, A B, L R, Start, Select. |
 | **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, Swap screen button, both screens (the lower one stays touchable). |
 
 - **6-Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6-Button skin covers a 3-button game too: just shrink the ones you don't need.
@@ -210,7 +210,7 @@ Zip names follow this pattern:
 
 and, for the other systems:
 
-`[Dreamcast | PS1 | N64 | etc.. ] Flex [Solid | Invisible] Zip - Part [1, 2 or 3]`
+`[Dreamcast | PS1 | N64 | etc. ] Flex [Solid | Invisible] Zip - Part [1, 2 or 3]`
 
 `6-Button Saturn Flex [D-Pad] [Solid | Invisible] Zip - Part [1, 2 or 3]`
 
