@@ -58,13 +58,18 @@ There are pictures, steps for installing several zips at once, and what to do if
 
 Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, Ultraviolet, Rainbow Bright, Sakura, Emerald, Cyber Teal, Crimson Classic, Classic Cabinet, Nightfall Purple, Hot Pink, Plain Noir, Completely Rainbow, Whiskey, Gunmetal, Blood & Bone, plus **Soft Light** (off-white, no neon) and **Blackout** (dark body, dark buttons). All sets have all 22.
 
+Genesis static skin
+
+<img width="900" alt="Genesis colorway" src="files/photos/colors-layouts/genesis-iphone.png" />
+
 iPhone PS1 Flex as example
 
-<img width="900" alt="Opacity" src="images/flex/PS1-iPhone-grid.png" />
+<img width="900" alt="colorway" src="images/flex/PS1-iPhone-grid.png" />
+
 
 iPad PS1 Flex as example
 
-<img width="900" alt="Opacity" src="images/flex/PS1-iPad-grid.png" />
+<img width="900" alt="colorway" src="images/flex/PS1-iPad-grid.png" />
 
 
 ## Starter Packs (Nightfall Purple)
