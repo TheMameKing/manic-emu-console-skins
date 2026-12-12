@@ -206,7 +206,7 @@ Things worth knowing:
 
 Zip names follow this pattern:
 
-`[ 3-Button, 6-Button [Genesis] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
+`[3-Button, 6-Button] [Genesis] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
 
 and, for the other systems:
 
