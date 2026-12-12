@@ -25,7 +25,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Gameboy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Flex)
 | **Gameboy Color** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Color-Flex)
 | **Gameboy Advance** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Advance-Flex)
-| **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex) (D-pad and Joystick)
+| **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex)
 | All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 ## Starter Packs (Nightfall Purple)
