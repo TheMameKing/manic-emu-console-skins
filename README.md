@@ -26,6 +26,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Game Boy Color** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Color-Flex)
 | **Game Boy Advance** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Advance-Flex)
 | **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex)
+| **Virtual Boy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Virtual-Boy-Flex)
 | All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 ## Installing from GitHub
@@ -192,7 +193,7 @@ Things worth knowing:
 | **Game Boy Color** | D-pad, A B, Start, Select. |
 | **Game Boy Advance** | D-pad, A B, L R, Start, Select. |
 | **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, Swap screen button, both screens (the lower one stays touchable). |
-
+| **Virtual Boy** | 2 D-pads, A B, L R, Select, Start, |
 - **6-Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6-Button skin covers a 3-button game too: just shrink the ones you don't need.
 
 - Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
@@ -254,7 +255,8 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | GBC | 66 | 9 |
 | GBA | 66 | 9 |
 | DS (D-pad and joystick) | 132 | 18 |
-| **Total** | **1,188** | **162** |
+| Virtual Boy | 66 | 9 |
+| **Total** | **1,254** | **171** |
 
 ## Known issues
 
