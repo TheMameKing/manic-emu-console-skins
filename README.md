@@ -27,7 +27,8 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Game Boy Advance** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Advance-Flex)
 | **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex)
 | **Virtual Boy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Virtual-Boy-Flex)
-| All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
+| **All** | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
+| **Retired looks** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Retired) 
 
 ## Installing from GitHub
 
