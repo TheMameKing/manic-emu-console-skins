@@ -187,7 +187,7 @@ Things worth knowing:
 | **PlayStation (PS1)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button that switches Controller Mode (analog / digital). |
 | **Nintendo 64** | Analog stick, D-pad, A B Z, L R, Start, and the four **C buttons** as one moveable cluster. |
 | **PSP** | Analog stick, D-pad, circle / cross / triangle / square, L R, Select, Start. |
-| **SNES** | D-pad A B Y X, L R, Start, Select. |
+| **SNES** | D-pad or Joystick, A B Y X, L R, Start, Select. |
 | **NES** | D-pad A B, Start, Select. |
 | **GameCube** | D-pad, Analog stick, C-stick, A B Y X, Z L R, Start. |
 | **Game Boy** | D-pad, A B, Start, Select. |
@@ -200,7 +200,6 @@ Things worth knowing:
 - Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
 - All Skins have **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
 - A GB skin also runs on Game Boy Color games, and a GBC skin on Game Boy games, but the custom background only works on the system a skin was made for. So there is one set for each. Pick the one that matches your game. GB and GBC skins do not work on Game Boy Advance games: the GBA has its own set, with L and R buttons.
-- The **SNES** skins have a D-pad only, like Manic's own SNES Flex skin. If you would like a joystick version, like the Genesis and Saturn ones, let me know and I can make one.
  - The **DS** skins also have a **SWAP** button that swaps the two screens (the same as the Swap Screens setting), so you can make either screen big and flip them instantly. There are two sets: **D-pad** and **Joystick**.
 - All skins have an iPhone and an iPad layout in the same file, portrait and landscape.
 
@@ -243,21 +242,21 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 
 | Set | Skins | Zips |
 |---|---|---|
-| Genesis | 264 | 36 |
+| Genesis (Joystick and D-pad) | 132 | 18 |
 | Dreamcast | 66 | 9 |
 | Saturn (joystick and D-pad) | 132 | 18 |
 | PS1 | 66 | 9 |
 | N64 | 66 | 9 |
 | PSP | 66 | 9 |
 | GameCube | 66 | 9 |
-| SNES | 66 | 9 |
+| SNES (Joystick and D-pad) | 132 | 18 |
 | NES | 66 | 9 |
 | GB | 66 | 9 |
 | GBC | 66 | 9 |
 | GBA | 66 | 9 |
 | DS (D-pad and joystick) | 132 | 18 |
 | Virtual Boy | 66 | 9 |
-| **Total** | **1,254** | **171** |
+| **Total** | **1,188** | **162** |
 
 ## Known issues
 
