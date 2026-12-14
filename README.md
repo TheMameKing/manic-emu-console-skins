@@ -198,6 +198,10 @@ Things worth knowing:
 | **Game Boy Advance** | D-pad, A B, L R, Start, Select. |
 | **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, Swap screen button, both screens (the lower one stays touchable). |
 | **Virtual Boy** | 2 D-pads, A B, L R, Select, Start, |
+| **SEGA Master System** | D-Pad, 1 2, start
+| **Game Gear** | D-Pad, 1 2, start
+| **SG-1000** | D-Pad, 1 2, start
+
 - **6-Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6-Button skin covers a 3-button game too: just shrink the ones you don't need.
 
 - Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
@@ -259,7 +263,10 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | GBA | 66 | 9 |
 | DS (D-pad and joystick) | 132 | 18 |
 | Virtual Boy | 66 | 9 |
-| **Total** | **1,188** | **162** |
+| SEGA Master System | 66 | 9 |
+| Game Gear | 66 | 9 |
+| SG-1000 | 66 | 9 |
+| **Total** | **1,386** | **189** |
 
 ## Known issues
 
