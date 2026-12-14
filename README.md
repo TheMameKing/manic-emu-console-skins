@@ -30,6 +30,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **SG-1000** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SG-1000-Flex)
 | **Master System** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Master-System-Flex)
 | **Game Gear** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Game-Gear-Flex)
+| **PC Engine / TurboGrafx-16** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PCE-Flex)
 | **All** | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 | **Retired looks** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Retired) 
 
@@ -198,13 +199,13 @@ Things worth knowing:
 | **Game Boy Advance** | D-pad, A B, L R, Start, Select. |
 | **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, Swap screen button, both screens (the lower one stays touchable). |
 | **Virtual Boy** | 2 D-pads, A B, L R, Select, Start, |
-| **SEGA Master System** | D-Pad, 1 2, start
-| **Game Gear** | D-Pad, 1 2, start
-| **SG-1000** | D-Pad, 1 2, start
+| **SEGA Master System** | D-pad, 1 2, start
+| **Game Gear** | D-pad, 1 2, start
+| **SG-1000** | D-pad, 1 2, start
+| **TurboGrafx-16 / PC Engine** | D-pad, I, II, III, IV, V, VI, mode (2/6), Start, Select
 
 - **6-Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6-Button skin covers a 3-button game too: just shrink the ones you don't need.
 
-- Genesis skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
 - All Skins have **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
 - A GB skin also runs on Game Boy Color games, and a GBC skin on Game Boy games, but the custom background only works on the system a skin was made for. So there is one set for each. Pick the one that matches your game. GB and GBC skins do not work on Game Boy Advance games: the GBA has its own set, with L and R buttons.
  - The **DS** skins also have a **SWAP** button that swaps the two screens (the same as the Swap Screens setting), so you can make either screen big and flip them instantly. There are two sets: **D-pad** and **Joystick**.
@@ -266,7 +267,8 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | SEGA Master System | 66 | 9 |
 | Game Gear | 66 | 9 |
 | SG-1000 | 66 | 9 |
-| **Total** | **1,386** | **189** |
+| PC Engine/TurboGrafx-16 | 66 | 9 |
+| **Total** | **1,452** | **198** |
 
 ## Known issues
 
