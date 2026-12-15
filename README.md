@@ -31,6 +31,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Master System** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Master-System-Flex)
 | **Game Gear** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Game-Gear-Flex)
 | **PC Engine / TurboGrafx-16** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PCE-Flex)
+| **3DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/3DS-Flex)
 | **All** | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 | **Retired looks** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Retired) 
 
@@ -203,6 +204,7 @@ Things worth knowing:
 | **Game Gear** | D-pad, 1 2, start
 | **SG-1000** | D-pad, 1 2, start
 | **TurboGrafx-16 / PC Engine** | D-pad, I, II, III, IV, V, VI, mode (2/6), Start, Select
+| **3DS** | D-pad, Joystick, C-Stick, A B X Y, R L ZR ZL, Select, Start, Swap screen Button, both Screens
 
 - **6-Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6-Button skin covers a 3-button game too: just shrink the ones you don't need.
 
@@ -268,7 +270,8 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | Game Gear | 66 | 9 |
 | SG-1000 | 66 | 9 |
 | PC Engine/TurboGrafx-16 | 66 | 9 |
-| **Total** | **1,452** | **198** |
+| 3DS | 66 | 9 |
+| **Total** | **1,518** | **207** |
 
 ## Known issues
 
