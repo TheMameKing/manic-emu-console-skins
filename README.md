@@ -31,6 +31,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Master System** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Master-System-Flex)
 | **Game Gear** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Game-Gear-Flex)
 | **PC Engine / TurboGrafx-16** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PCE-Flex)
+| **Flash** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Flash-Flex)
 | **3DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/3DS-Flex)
 | **32x** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/32x-Flex)
 | **Sega CD** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SegaCD-Flex)
