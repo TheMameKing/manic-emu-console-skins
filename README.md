@@ -6,6 +6,8 @@ For full non-cropped photos go to my [DeltaStyles](https://deltastyles.com/user/
 
 Looking for MAME / arcade skins? They live in the [arcade skins repo](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
+For a quick start go here [**Starter Packs**](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
+
 
 All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega, Manic EMU or Sony. "Genesis" and "Mega Drive", "Saturn", "Dreamcast", "PS1" are only used to say which system the skins are for.
 
