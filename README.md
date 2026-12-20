@@ -39,6 +39,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Sega CD** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SegaCD-Flex)
 | **WonderSwan** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/WonderSwan-Flex)
 | **PS2** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PS2-Flex)
+| **PSV** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PSV-Flex)
 | **All** | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 | **Retired looks** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Retired) 
 
