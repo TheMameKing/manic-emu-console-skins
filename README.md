@@ -9,7 +9,7 @@ Looking for MAME / arcade skins? They live in the [arcade skins repo](https://gi
 For a quick start go here [**Starter Packs**](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 
-All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega, Manic EMU or Sony. "Genesis" and "Mega Drive", "Saturn", "Dreamcast", "PS1" are only used to say which system the skins are for.
+All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega, Nintendo, Sony, Adobe or Manic EMU. "Genesis" and "Mega Drive", "Saturn", "Dreamcast", "PS1", "PSP", "N64", "GameCube", "SNES", "NES", "Game Boy", "GB", "GBC", "GBA", "DS", "Virtual Boy", "Game Gear", "Master System", "SG-1000", "PC Engine", "TurboGrafx-16", "3DS", "Flash", "Sega CD", "32X", "WonderSwan", "PS2" and "PS Vita" are only used to say which system the skins are for.
 
 **⬇ Download the skins from the Releases page ⬇**
 
@@ -19,29 +19,30 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Dreamcast** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Dreamcast-FLEX)
 | **Saturn** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Saturn-Flex)
 | **PS1** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PS1-Flex)
+| **PS2** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PS2-Flex)
+| **PS Vita** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PSV-Flex)
 | **N64** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/N64-Flex)
 | **GameCube** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/GameCube-Flex)
 | **PSP** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PSP-Flex)
-| **SNES** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SNES-Flex)
+| **SNES** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SNES-Flex) (D-pad and Joystick)
 | **NES** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/NES-Flex)
-| **Game Boy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Flex)
-| **Game Boy Color** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Color-Flex)
-| **Game Boy Advance** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Gameboy-Advance-Flex)
-| **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex)
-| **Virtual Boy** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Virtual-Boy-Flex)
-| **SG-1000** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SG-1000-Flex)
-| **Master System** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Master-System-Flex)
-| **Game Gear** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Game-Gear-Flex)
-| **PC Engine / TurboGrafx-16** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PCE-Flex)
-| **Flash** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Flash-Flex)
-| **3DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/3DS-Flex)
-| **32x** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/32x-Flex)
+| **Famicom Disk System (FDS)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/FDS-Flex)
+| **Game Boy (GB)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/GB-Flex)
+| **Game Boy Color (GBC)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/GBC-Flex)
+| **Game Boy Advance (GBA)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/GBA-Flex)
+| **Nintendo DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/DS-Flex) (D-pad and Joystick)
+| **Virtual Boy (VB)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/VB-Flex)
+| **Game Gear (GG)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/GG-Flex)
+| **Master System (SMS)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SMS-Flex)
+| **SG-1000** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SG1000-Flex)
+| **PC Engine / TurboGrafx-16 (PCE)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PCE-Flex)
+| **Nintendo 3DS** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/3DS-Flex)
+| **Flash** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Flash-Flex) (D-pad and Arrows)
 | **Sega CD** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SegaCD-Flex)
-| **WonderSwan** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/WonderSwan-Flex)
-| **PS2** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PS2-Flex)
-| **PSV** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/PSV-Flex)
-| **All** | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
-| **Retired looks** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Retired) 
+| **32X** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/32X-Flex)
+| **WonderSwan (WS)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/WonderSwan-Flex)
+| All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
+
 
 ## Installing from GitHub
 
@@ -101,7 +102,7 @@ The same layouts and 22 colorways as the arcade skins, with the buttons wired to
 - **Original (notch)** and **Dynamic Island** versions, each with **Normal** and **Full Screen** looks. If your iPhone has a Dynamic Island, use the Dynamic Island skins so the controls stay clear of it. If it has an older notch or no island, use the Original ones.
 - **Right-handed and Left-handed** versions (see below).
 
-TOTALS: 1,056 skins in 144 zips Split 48 zips per release
+TOTALS: 2,178 skins in 297 zips Split 48 zips per release
 
 ### Which zip do I need?
 
@@ -157,7 +158,9 @@ GameCube
 <img width="600" alt="before and after" src="images/flex/GC.png" />
 
 
-> **Experimental.** Tested by me on an iPhone XR and an iPad mini (5th generation) with Manic EMU 2.0.2. If something doesn't work on a game you play, please open an issue and tell me the game and your device.
+> **Experimental.** Tested by me on an iPhone XR and an iPad mini (5th generation) with Manic EMU 2.1.0. If something doesn't work on a game you play, please open an issue and tell me the game and your device.
+
+> **iPhone Duo:** not tested yet. Every flex skin has both an iPhone and an iPad layout, so it should have one to use, but I don't know which one Manic picks on a folding screen. If you have a Duo, please tell me how it looks.
 
 
 ** Download the skins from the Releases page above **
@@ -194,42 +197,62 @@ Things worth knowing:
 
 | System | Controls |
 |---|---|
-| **Sega Genesis / Mega Drive** | 3 or 6 Button, with a **joystick** or a **D-pad** and Select and Start. |
+| **Sega Genesis / Mega Drive** | 6 Button (X Y Z over A B C), with a **joystick** or a **D-pad**. |
 | **Dreamcast** | Analog stick, D-pad, A B X Y, L R, Start. |
 | **Sega Saturn** | A B C X Y Z, L R, Start, with a **joystick** or a **D-pad** (Manic's own Saturn flex skin has a D-pad only). |
 | **PlayStation (PS1)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button that switches Controller Mode (analog / digital). |
+| **PlayStation 2 (PS2)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button (analog toggle). |
+| **PlayStation Vita (PSV)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start. The Vita itself has no L2 R2 L3 R3 (some homebrew games use them), so they are there to match Manic's own skin. |
 | **Nintendo 64** | Analog stick, D-pad, A B Z, L R, Start, and the four **C buttons** as one moveable cluster. |
 | **PSP** | Analog stick, D-pad, circle / cross / triangle / square, L R, Select, Start. |
-| **SNES** | D-pad or Joystick, A B Y X, L R, Start, Select. |
-| **NES** | D-pad A B, Start, Select. |
-| **GameCube** | D-pad, Analog stick, C-stick, A B Y X, Z L R, Start. |
-| **Game Boy** | D-pad, A B, Start, Select. |
-| **Game Boy Color** | D-pad, A B, Start, Select. |
-| **Game Boy Advance** | D-pad, A B, L R, Start, Select. |
-| **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, Swap screen button, both screens (the lower one stays touchable). |
-| **Virtual Boy** | 2 D-pads, A B, L R, Select, Start, |
-| **SEGA Master System** | D-pad, 1 2, start
-| **Game Gear** | D-pad, 1 2, start
-| **SG-1000** | D-pad, 1 2, start
-| **TurboGrafx-16 / PC Engine** | D-pad, I, II, III, IV, V, VI, mode (2/6), Start, Select
-| **3DS** | D-pad, Joystick, C-Stick, A B X Y, R L ZR ZL, Select, Start, Swap screen Button, both Screens
+| **SNES** | D-pad **or** joystick, A B X Y, L R, Select, Start. |
+| **NES** | D-pad, A B, Select, Start. |
+| **FDS** | D-pad, A B, Select, Start. |
+| **Game Boy (GB)** | D-pad, A B, Select, Start. |
+| **Game Boy Color (GBC)** | D-pad, A B, Select, Start. |
+| **Game Boy Advance (GBA)** | D-pad, A B, L R, Select, Start. |
+| **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, both screens (the lower one stays touchable). |
+| **Virtual Boy (VB)** | Two D-pads (left and right, like the real controller), A B, L R, Select, Start. |
+| **Game Gear (GG)** | D-pad, buttons **1** and **2**, Start. |
+| **Master System (SMS)** | D-pad, buttons **1** and **2**, Start (Pause). |
+| **SG-1000** | D-pad, buttons **1** and **2**, Start. |
+| **PC Engine / TurboGrafx-16 (PCE)** | D-pad, six buttons **I to VI** (I and II are the main two), a **2/6** mode button, Run, Select. |
+| **Nintendo 3DS** | Circle pad, C-stick, D-pad, A B X Y, L R ZL ZR, Select, Start, both screens (moveable and stackable; the lower one stays touchable) and a **SWAP** button that swaps the two screens. |
+| **Flash** | D-pad **or** four separate arrow buttons, A B X Y, L1 L2 R1 R2, L3 R3, Select, Start. The screen works as a mouse. |
+| **Sega CD** | D-pad or joystick (two sets), A B C, X Y Z, Start, and a **MODE** button. |
+| **32X** | D-pad or joystick (two sets), A B C, X Y Z, Start, and a **MODE** button. |
+| **WonderSwan / WonderSwan Color (WS)** | D-pad, A B, the four buttons **Y1 to Y4**, Start, and a **ROT** button that rotates the screen. |
+| **GameCube** | Analog stick, C-stick, D-pad, A B X Y, Z, L R, Start. |
 
-- **6-Button** **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6-Button skin covers a 3-button game too: just shrink the ones you don't need.
+- **6 Button** has **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 button game too: just shrink the ones you don't need.
 
-- All Skins have **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
+- The Genesis skins (the regular ones) have the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins. On Genesis the Insert Coin button sends **Select** (some games use it, for example the taunt in Fatal Fury 2).
+- The **Genesis flex** skins use the console look instead: a joystick or a D-pad, A B C, X Y Z, Start, and a **MODE** button (the Genesis Mode button, which some 6-button games use, for example the taunt in Fatal Fury 2), plus the LOAD / SAVE / FF row. Delete any older Genesis flex skin in Manic before installing them, because Manic won't replace an installed skin.
+- The Dreamcast, Saturn, PS1, PS2, PSV, N64, PSP, GameCube, SNES, NES, FDS, GB, GBC, GBA, DS, VB, GG, SMS, SG-1000, PCE, 3DS, WS, Sega CD and 32X skins have a **LOAD / SAVE / FF** row (quick load, quick save, fast forward) next to Manic's own buttons.
 - A GB skin also runs on Game Boy Color games, and a GBC skin on Game Boy games, but the custom background only works on the system a skin was made for. So there is one set for each. Pick the one that matches your game. GB and GBC skins do not work on Game Boy Advance games: the GBA has its own set, with L and R buttons.
- - The **DS** skins also have a **SWAP** button that swaps the two screens (the same as the Swap Screens setting), so you can make either screen big and flip them instantly. There are two sets: **D-pad** and **Joystick**.
+- The **SNES** skins come in two sets: **D-pad** (like Manic's own SNES Flex skin) and **Joystick**. The D-pad is the better fit for most games. The joystick is a nice extra for games with heavy diagonal movement or a lock-on, like RPGs and beat-em-ups. They have different identifiers, so you can keep both installed.
+- The **DS** skins also have a **SWAP** button that swaps the two screens (the same as the Swap Screens setting), so you can make either screen big and flip them instantly. There are two sets: **D-pad** and **Joystick**.
+- The **Game Gear**, **Master System** and **SG-1000** skins are three separate sets, one per system, and look the same. Pick the one that matches your game: a skin only works with its own system. The two buttons are labelled **1** and **2**, like the real consoles.
+- The **PC Engine (PCE)** skins have the six buttons laid out like an Avenue Pad 6: **I, II, III** on the bottom row (right to left) and **VI, V, IV** on top. The small **2/6** button is the mode switch: in 2-button mode only I and II work, and tapping 2/6 switches to 6-button mode for games that use all six (for example Street Fighter II). Switch back to 2-button mode for games that only use two buttons, or the extra buttons can make them glitch.
+- The **Nintendo 3DS** skins keep Manic's own two-screen setup. In Manic's flex editor you can move and resize each screen separately, or stack them so one covers the other, and the touch input follows the lower screen wherever you put it. The **SWAP** button does the same as Manic's Swap Screens setting, so you can flip the screens during a game. The circle pad and C-stick are drawn as floating knobs. Check that your 3DS games run well on your device first: Manic's 3DS core is heavy.
+- The **Sega CD** and **32X** skins have six buttons. In Manic's settings for the system, set the controller to **6 button** if X, Y and Z don't respond. Both also have a **MODE** button (the Genesis Mode button). It works in the games I tried (for example Eternal Champions on the Sega CD and Doom on the 32X), but only some games use it.
+- The **Flash** skins are a plain gamepad: A B X Y, four shoulder buttons, L3 and R3, Select and Start, plus a **FF** (fast forward) button. They come in two sets: **D-Pad** (a normal D-pad) and **Arrows** (four separate arrow buttons that you can place anywhere: put them close together so you can hit two at once for corner jumps, or spread them out to avoid accidental diagonals). Both send Manic's stick directions. Flash games use the keyboard and mouse, so set your buttons first in Manic's Flash controller settings: for example set the stick directions to the arrow keys (or WASD) and the face buttons to the game's action keys (this is saved per game). The screen works as a mouse, and it stays accurate when you move or resize the screen. The Flash core has no save states, so these skins have no LOAD or SAVE buttons.
+- The **Virtual Boy** controller has two D-pads, so the VB skins do too. The right one starts a little smaller than the left one on some screens. Move and resize it in the flex editor to suit you.
 - All skins have an iPhone and an iPad layout in the same file, portrait and landscape.
 
 ## Which zip do I need?
 
 Zip names follow this pattern:
 
-`[3-Button, 6-Button] [Genesis] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
+`6-Button Genesis Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
 
 and, for the other systems:
 
-`[Dreamcast | PS1 | N64 | etc. ] Flex [Solid | Invisible] Zip - Part [1, 2 or 3]`
+`[Dreamcast | PS1 | PS2 | PSV | N64 | PSP | GameCube | SNES | NES | FDS | GB | GBC | GBA | DS | VB | GG | SMS | SG-1000 | PCE | 3DS | Flash | WS | SegaCD | 32X] Flex [Solid | Invisible] Zip - Part [1, 2 or 3]`
+
+`[DS | SNES | SegaCD | 32X] Flex Joystick [Solid | Invisible] Zip - Part [1, 2 or 3]`
+
+`Flash Flex [D-Pad | Arrows] [Solid | Invisible] Zip - Part [1, 2 or 3]`
 
 `6-Button Saturn Flex [D-Pad] [Solid | Invisible] Zip - Part [1, 2 or 3]`
 
@@ -237,49 +260,76 @@ Anything you leave out of the name is the default:
 
 | In the name | What it means |
 |---|---|
-| nothing after `Flex` | Joystick (or the system's normal controls), Alpha .55 (55% opaque) |
+| nothing after `Flex` | Joystick (or the system's normal controls), 55% see-through, works on **iPhone and iPad** |
 | `D-Pad` | D-pad instead of a joystick (MAME, Genesis, Saturn) |
-| `Solid` | Controls at Alpha 1 (100% opaque). Easier to see if you have trouble with the dim ones. |
-| `Invisible` | Controls at Alpha .30 (30% Opaque). Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
-| `Joystick` | DS only: the joystick set. The DS zips without it have the D-pad. |
-| `Genesis`, `Saturn`, `Dreamcast`, `PS1`, `N64`, `PSP`, `etc.` | The system |
+| `Joystick` | DS, SNES, Sega CD and 32X only: the joystick set. The zips without it have the D-pad. |
+| `D-Pad` / `Arrows` | Flash only: the D-pad set, or the set with four separate arrow buttons. |
+| `Solid` | Controls at full opacity. Easier to see if you have trouble with the dim ones. |
+| `Invisible` | Controls at 30%. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
+| `Genesis`, `Saturn`, `Dreamcast`, `PS1`, `PS2`, `PSV`, `N64`, `PSP`, `GameCube`, `SNES`, `NES`, `FDS`, `GB`, `GBC`, `GBA`, `DS`, `VB`, `GG`, `SMS`, `SG-1000`, `PCE`, `3DS`, `Flash`, `WS`, `SegaCD`, `32X` | The system |
 | `iPhone Only` or `iPad Only` | A one-device copy, see below (Genesis only) |
 | `Part 1 / 2 / 3` | The 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout. |
 
 Examples:
+- `6-Button Genesis Flex Zip - Part 1`: Genesis, joystick.
 - `6-Button Genesis Flex D-Pad Zip - Part 1`: Genesis, D-pad.
-- `PS1 Flex Zip - Part 2`: PlayStation 1, standard opacity.
+- `PS1 Flex Zip - Part 2`: PlayStation, 55% see-through.
+- `SNES Flex Solid Zip - Part 1`: SNES, D-pad, full opacity.
+- `SNES Flex Joystick Zip - Part 1`: SNES, joystick, 55% see-through.
+- `GBC Flex Invisible Zip - Part 3`: Game Boy Color, 30% opacity, Soft Light and Blackout.
 
 ### One skin for iPhone and iPad, or one device only?
 
 The normal zips carry **both an iPhone and an iPad layout in the same skin**. Manic picks the right one for your device, so you grab one set and you are done.
 
-The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout, standard opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
+The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout, 55% opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
 
 ### How many skins
 
 | Set | Skins | Zips |
 |---|---|---|
-| Genesis (Joystick and D-pad) | 132 | 18 |
+| Genesis | 132 | 18 |
 | Dreamcast | 66 | 9 |
 | Saturn (joystick and D-pad) | 132 | 18 |
 | PS1 | 66 | 9 |
+| PS2 | 66 | 9 |
+| PSV | 66 | 9 |
 | N64 | 66 | 9 |
 | PSP | 66 | 9 |
 | GameCube | 66 | 9 |
-| SNES (Joystick and D-pad) | 132 | 18 |
+| SNES (D-pad and joystick) | 132 | 18 |
 | NES | 66 | 9 |
+| FDS (Famicom Disk System) | 66 | 9 |
 | GB | 66 | 9 |
 | GBC | 66 | 9 |
 | GBA | 66 | 9 |
 | DS (D-pad and joystick) | 132 | 18 |
-| Virtual Boy | 66 | 9 |
-| SEGA Master System | 66 | 9 |
-| Game Gear | 66 | 9 |
+| VB | 66 | 9 |
+| GG | 66 | 9 |
+| SMS (Master System) | 66 | 9 |
 | SG-1000 | 66 | 9 |
-| PC Engine/TurboGrafx-16 | 66 | 9 |
+| PCE (PC Engine) | 66 | 9 |
 | 3DS | 66 | 9 |
-| **Total** | **1,518** | **207** |
+| Flash (D-pad and Arrows and joystick) | 198 | 27 |
+| Sega CD (D-pad and joystick) | 132 | 18 |
+| 32X (D-pad and joystick) | 132 | 18 |
+| WS (WonderSwan) | 66 | 9 |
+| **Total** | **2,244** | **306** |
+
+
+
+## Installing from GitHub
+
+1. Download the zips you want.
+2. In the Files app, **press and hold** the zip, tap **Share**, then choose **Manic EMU**.
+3. The **ZIP File Handling** screen appears. **Tap the zip so the red check mark is on**, then tap **Confirm**. The check mark is what unzips the skins. If you skip it, Manic imports the zip as a game instead of as skins.
+4. In Manic EMU, assign a Flex skin to your games.
+
+There are pictures, steps for installing several zips at once, and what to do if you imported a zip as a game by mistake in the [arcade repo's install guide](https://github.com/TheMameKing/manic-emu-arcade-skins#installing-from-github). The steps are the same.
+
+**Prefer to install single skins?** Tap the zip in Files to unzip it, then tap a `.manicskin` file. It opens in Manic EMU and imports right away.
+
+**Updating a skin you already have?** Manic won't replace an installed skin with a new copy of the same one. Delete the old skin in Manic first, then import the new one.
 
 ## Known issues
 
