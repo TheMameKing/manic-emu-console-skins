@@ -190,7 +190,14 @@ Things worth knowing:
   - Three settings to choose how widely the picture applies: **all systems**, **this system only**, or **this game only**. The default is **this system**.
   - **Remove background**.
 
-  Because the default is per system, all Flex skins on a system, including Manic's own, share the same background. That is the compromise that makes the background work with these skins. 
+Because the default is per system, all Flex skins on a system, including Manic's own, share the same background. That is the compromise that makes the background work with these skins. 
+
+ Tips 
+- **Moving buttons stuck near the screen edge:** If a button is too close to the top or bottom edge and iOS triggers the Lock Screen or App Switcher instead of dragging it, touch the stuck button and any other button at the exact same moment in the flex editor, then drag the stuck one while you keep holding the 2nd button. If you are still having trouble it helps to slightly move the 2nd button as you drag the stuck one so it registers the 2 inputs cleanly. This trick can also be used to move the button closer to the edge. 
+- **Load / Save near the home bar:** move them out of the bottom-middle swipe zone using (✥). If you'd rather keep them there, open the Menu (☰) or Flex (✥) first so a swipe from the bottom doesn't trigger Load or Save when closing/switching the app.
+- If the game looks stretched or squished adjust the screen size in the flex menu
+- If you shrink a button and move it under the flex menu (skinny bar with the options) at the top it will get stuck, the only way I found to get it unstuck is the Reset Button Placement (⟳) button.
+- Quick Load and Quick Save are meant as extras. Always save with the game's own save menu when you're done to be on the safe side, then close the game with the Menu button. Don't force-quit by swiping the app away first, because the save can fail to register. (Use Quick Save after you have saved using the game's save system, that way you can use Quick Load and jump past the menus and have the games built in save system as a back-up)
 
 
 ## What's in the release
@@ -198,31 +205,31 @@ Things worth knowing:
 | System | Controls |
 |---|---|
 | **Sega Genesis / Mega Drive** | 6 Button (X Y Z over A B C), with a **joystick** or a **D-pad**. |
-| **Dreamcast** | Analog stick, D-pad, A B X Y, L R, Start. |
+| **Dreamcast** |  joystick, D-pad, A B X Y, L R, Start. |
 | **Sega Saturn** | A B C X Y Z, L R, Start, with a **joystick** or a **D-pad** (Manic's own Saturn flex skin has a D-pad only). |
-| **PlayStation (PS1)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button that switches Controller Mode (analog / digital). |
-| **PlayStation 2 (PS2)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button (analog toggle). |
-| **PlayStation Vita (PSV)** | D-pad and both analog sticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start. The Vita itself has no L2 R2 L3 R3 (some homebrew games use them), so they are there to match Manic's own skin. |
-| **Nintendo 64** | Analog stick, D-pad, A B Z, L R, Start, and the four **C buttons** as one moveable cluster. |
-| **PSP** | Analog stick, D-pad, circle / cross / triangle / square, L R, Select, Start. |
+| **PlayStation (PS1)** | D-pad and both joysticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button that switches Controller Mode (analog / digital). |
+| **PlayStation 2 (PS2)** | D-pad and both joysticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start, and the **M** button (analog toggle). |
+| **PlayStation Vita (PSV)** | D-pad and both joysticks, circle / cross / triangle / square, L1 L2 R1 R2, L3 R3, Select, Start. The Vita itself has no L2 R2 L3 R3 (some homebrew games use them), so they are there to match Manic's own skin. |
+| **Nintendo 64** | joystick, D-pad, A B Z, L R, Start, and the four **C buttons** as one moveable cluster. |
+| **PSP** | joystick, D-pad, circle / cross / triangle / square, L R, Select, Start. |
 | **SNES** | D-pad **or** joystick, A B X Y, L R, Select, Start. |
-| **NES** | D-pad, A B, Select, Start. |
-| **FDS** | D-pad, A B, Select, Start. |
-| **Game Boy (GB)** | D-pad, A B, Select, Start. |
-| **Game Boy Color (GBC)** | D-pad, A B, Select, Start. |
-| **Game Boy Advance (GBA)** | D-pad, A B, L R, Select, Start. |
-| **Nintendo DS** | D-pad or **joystick**, A B X Y, L R, Select, Start, both screens (the lower one stays touchable). |
+| **NES** | D-pad or joystick, A B, Select, Start. |
+| **FDS** | D-pad or joystick, A B, Select, Start. |
+| **Game Boy (GB)** | D-pad or joystick, A B, Select, Start. |
+| **Game Boy Color (GBC)** | D-pad or joystick, A B, Select, Start. |
+| **Game Boy Advance (GBA)** | D-pad or joystick, A B, L R, Select, Start. |
+| **Nintendo DS** | D-pad or joystick, A B X Y, L R, Select, Start, both screens (the lower one stays touchable). |
 | **Virtual Boy (VB)** | Two D-pads (left and right, like the real controller), A B, L R, Select, Start. |
-| **Game Gear (GG)** | D-pad, buttons **1** and **2**, Start. |
-| **Master System (SMS)** | D-pad, buttons **1** and **2**, Start (Pause). |
-| **SG-1000** | D-pad, buttons **1** and **2**, Start. |
-| **PC Engine / TurboGrafx-16 (PCE)** | D-pad, six buttons **I to VI** (I and II are the main two), a **2/6** mode button, Run, Select. |
+| **Game Gear (GG)** | D-pad or joystick, buttons **1** and **2**, Start. |
+| **Master System (SMS)** | D-pad or joystick, buttons **1** and **2**, Start (Pause). |
+| **SG-1000** | D-pad or joystick, buttons **1** and **2**, Start. |
+| **PC Engine / TurboGrafx-16 (PCE)** | D-pad or joystick, six buttons **I to VI** (I and II are the main two), a **2/6** mode button, Run, Select. |
 | **Nintendo 3DS** | Circle pad, C-stick, D-pad, A B X Y, L R ZL ZR, Select, Start, both screens (moveable and stackable; the lower one stays touchable) and a **SWAP** button that swaps the two screens. |
-| **Flash** | D-pad **or** four separate arrow buttons, A B X Y, L1 L2 R1 R2, L3 R3, Select, Start. The screen works as a mouse. |
-| **Sega CD** | D-pad or joystick (two sets), A B C, X Y Z, Start, and a **MODE** button. |
-| **32X** | D-pad or joystick (two sets), A B C, X Y Z, Start, and a **MODE** button. |
-| **WonderSwan / WonderSwan Color (WS)** | D-pad, A B, the four buttons **Y1 to Y4**, Start, and a **ROT** button that rotates the screen. |
-| **GameCube** | Analog stick, C-stick, D-pad, A B X Y, Z, L R, Start. |
+| **Flash** | D-pad, joystick **or** four separate arrow buttons, A B X Y, L1 L2 R1 R2, L3 R3, Select, Start. The screen works as a mouse. |
+| **Sega CD** | D-pad or joystick, A B C, X Y Z, Start, and a **MODE** button. |
+| **32X** | D-pad or joystick, A B C, X Y Z, Start, and a **MODE** button. |
+| **WonderSwan / WonderSwan Color (WS)** | D-pad, joystick, or 4 arrows (X1-X4), A B, the four buttons **Y1 to Y4**, Start, and a **ROT** button that rotates the screen. |
+| **GameCube** | joystick stick, C-stick, D-pad, A B X Y, Z, L R, Start. |
 
 - **6 Button** has **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 button game too: just shrink the ones you don't need.
 
@@ -236,8 +243,12 @@ Things worth knowing:
 - The **PC Engine (PCE)** skins have the six buttons laid out like an Avenue Pad 6: **I, II, III** on the bottom row (right to left) and **VI, V, IV** on top. The small **2/6** button is the mode switch: in 2-button mode only I and II work, and tapping 2/6 switches to 6-button mode for games that use all six (for example Street Fighter II). Switch back to 2-button mode for games that only use two buttons, or the extra buttons can make them glitch.
 - The **Nintendo 3DS** skins keep Manic's own two-screen setup. In Manic's flex editor you can move and resize each screen separately, or stack them so one covers the other, and the touch input follows the lower screen wherever you put it. The **SWAP** button does the same as Manic's Swap Screens setting, so you can flip the screens during a game. The circle pad and C-stick are drawn as floating knobs. Check that your 3DS games run well on your device first: Manic's 3DS core is heavy.
 - The **Sega CD** and **32X** skins have six buttons. In Manic's settings for the system, set the controller to **6 button** if X, Y and Z don't respond. Both also have a **MODE** button (the Genesis Mode button). It works in the games I tried (for example Eternal Champions on the Sega CD and Doom on the 32X), but only some games use it.
-- The **Flash** skins are a plain gamepad: A B X Y, four shoulder buttons, L3 and R3, Select and Start, plus a **FF** (fast forward) button. They come in two sets: **D-Pad** (a normal D-pad) and **Arrows** (four separate arrow buttons that you can place anywhere: put them close together so you can hit two at once for corner jumps, or spread them out to avoid accidental diagonals). Both send Manic's stick directions. Flash games use the keyboard and mouse, so set your buttons first in Manic's Flash controller settings: for example set the stick directions to the arrow keys (or WASD) and the face buttons to the game's action keys (this is saved per game). The screen works as a mouse, and it stays accurate when you move or resize the screen. The Flash core has no save states, so these skins have no LOAD or SAVE buttons.
+- The **Flash** skins are a plain gamepad: A B X Y, four shoulder buttons, L3 and R3, Select and Start, plus a **FF** (fast forward) button. They come in two sets: **D-Pad** (a normal D-pad) and **Arrows** (four separate arrow buttons that you can place anywhere: put them close together so you can hit two at once for corner jumps, or spread them out to avoid accidental diagonals). Both send Manic's stick directions. Flash games use the keyboard and mouse, so set your buttons first in Manic's Skin Button Binding: for example set the stick directions to the arrow keys (or WASD) and the face buttons to the game's action keys (this is saved per game). The screen works as a mouse, and it stays accurate when you move or resize the screen. The Flash core has no save states, so these skins have no LOAD or SAVE buttons.
 - The **Virtual Boy** controller has two D-pads, so the VB skins do too. The right one starts a little smaller than the left one on some screens. Move and resize it in the flex editor to suit you.
+
+- The **WonderSwan**: Use the layout that matches your ROT setting, because the core remaps the buttons otherwise, example: dont use the "landscape" button mapping on a vertical game, when i say landscape layout i don't mean the phones physical orientation but the cores rotated mapping. You may have to hit rot and try the buttons for the game because ROT doesn't change the screen shape just the button mapping. You can always squish the screen using the flex menu so landscape games can be played in vertical and look good and so vertical games can be played in landscape.
+
+
 - All skins have an iPhone and an iPad layout in the same file, portrait and landscape.
 
 ## Which zip do I need?
@@ -261,7 +272,7 @@ Anything you leave out of the name is the default:
 | In the name | What it means |
 |---|---|
 | nothing after `Flex` | Joystick (or the system's normal controls), 55% see-through, works on **iPhone and iPad** |
-| `D-Pad` | D-pad instead of a joystick (MAME, Genesis, Saturn) |
+| `D-Pad` | D-pad instead of a joystick (Genesis, Saturn) |
 | `Joystick` | DS, SNES, Sega CD and 32X only: the joystick set. The zips without it have the D-pad. |
 | `D-Pad` / `Arrows` | Flash only: the D-pad set, or the set with four separate arrow buttons. |
 | `Solid` | Controls at full opacity. Easier to see if you have trouble with the dim ones. |
@@ -288,33 +299,33 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 
 | Set | Skins | Zips |
 |---|---|---|
-| Genesis | 132 | 18 |
+| Genesis (D-pad and Joystick) | 132 | 18 |
 | Dreamcast | 66 | 9 |
-| Saturn (joystick and D-pad) | 132 | 18 |
+| Saturn (D-pad and Joystick) | 132 | 18 |
 | PS1 | 66 | 9 |
 | PS2 | 66 | 9 |
 | PSV | 66 | 9 |
 | N64 | 66 | 9 |
 | PSP | 66 | 9 |
 | GameCube | 66 | 9 |
-| SNES (D-pad and joystick) | 132 | 18 |
-| NES | 66 | 9 |
-| FDS (Famicom Disk System) | 66 | 9 |
-| GB | 66 | 9 |
-| GBC | 66 | 9 |
-| GBA | 66 | 9 |
+| SNES (D-pad and Joystick) | 132 | 18 |
+| NES (D-pad and Joystick) | 132 | 18 |
+| FDS (Famicom Disk System) (D-pad and Joystick) | 132 | 18 |
+| GB (D-pad and Joystick) | 132 | 18 |
+| GBC (D-pad and Joystick) | 132 | 18 |
+| GBA (D-pad and Joystick) | 132 | 18 |
 | DS (D-pad and joystick) | 132 | 18 |
 | VB | 66 | 9 |
-| GG | 66 | 9 |
-| SMS (Master System) | 66 | 9 |
-| SG-1000 | 66 | 9 |
-| PCE (PC Engine) | 66 | 9 |
+| GG (D-pad and Joystick) | 132 | 18 |
+| SMS (Master System) (D-pad and Joystick) | 132 | 18 |
+| SG-1000 (D-pad and Joystick) | 132 | 18 |
+| PCE (PC Engine) (D-pad and Joystick) | 132 | 18 |
 | 3DS | 66 | 9 |
 | Flash (D-pad and Arrows and joystick) | 198 | 27 |
 | Sega CD (D-pad and joystick) | 132 | 18 |
 | 32X (D-pad and joystick) | 132 | 18 |
-| WS (WonderSwan) | 66 | 9 |
-| **Total** | **2,244** | **306** |
+| WonderSwan (D-pad and Arrows and joystick) | 198 | 27 |
+| **Total** | **2,970** | **405** |
 
 
 
@@ -336,8 +347,12 @@ There are pictures, steps for installing several zips at once, and what to do if
 - Flex skins draw each control as one piece, so buttons press down as a whole, well included.
 - Some controls in Manic's own layouts touch or overlap a little (for example the four face buttons on PSP). The skins keep Manic's positions, so a press right at the corner between two buttons may press both.
 - On the DS screens the shrunken screens show a black bar straight across the screen horizontally in portrait, and vertically in landscape.
+- On wonderswan if you use the button mapping for a vertical game on a horizontal game without changing the rot setting to match, 2 buttons stop being mapped since the button mapping changes for vertical and horizontal games.
+- Buttons can get stuck by ios if they sit to close to the home bar or the top of the screen and you go to move them in the flex menu because of the app switcher gesture. To fix this issue you have to tap a 2nd button simultaneously as the stuck one and drag the stuck one all in one action without taking the finger off the 2nd button. It may take a few tries to "hook" the button
+- Flash and PSV don't have quick load or quick save because there's no core support
+- There is one issue i have trouble replicating and it's hard to explain but i feel it should be added, There is a very rare thing that has happened to me when using the flex menu when moving buttons around, usually the screen is what triggers it for me, but when you go to click done after moving the buttons/screen it will say something along the lines of this layout can't be done/accepted, it may not be those exact words but if it happens to you, you'll know what it is right away because it doesn't let you hit done. The way to fix this mysterious issue is to move some of the buttons/screen around that you just got done moving in the menu and then hitting done again. I can't tell you what triggers it but i know its tied to how stuff is laid out on the screen. Like i said it's hard to replicate, or I would give more details because you can use the same layout and it'll never trigger but then one time you'll go to move the buttons to where you usually do and it'll throw that message. But the fix is to rearrange stuff alittle, hit done, then just move them back to where you wanted, it only ever happens when moving stuff but the chance of it happening is extremely small (has only happened a handful of times across the 100s of tests i do moving stuff around and testing skins.) and its not game breaking or anything just a minor inconvenience. 
+- WonderSwan is the only system i've built for that doesn't accept the joystick key and requires a D-pad, so the joystick uses the D-pads input keys on the WonderSwan.
   
-
 ## Making your own console version of a skin
 
 People have been changing the `gameTypeIdentifier` in an arcade skin to use it on another system. That gets close, but the **button names also have to match the system**. Arcade skins use `l1` and `r1` for Buttons 5 and 6, and the Genesis has no `l1` or `r1`, so those two buttons do nothing and there is no C or Z. The Genesis inputs are `a`, `b`, `c`, `x`, `y` and `z`.
