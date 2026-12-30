@@ -41,7 +41,7 @@ All art is original. No real game characters, logos or artwork appear on any ski
 | **Sega CD** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/SegaCD-Flex)
 | **32X** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/32x-Flex)
 | **WonderSwan (WS)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/WonderSwan-Flex)
-| **Neo Geo Pocket (NGP) | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/NGP-Flex)
+| **Neo Geo Pocket/Color (NGP)** | | | | [Flex](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/NGP-Flex)
 | All | | | | [Flex Starter Pack](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 
@@ -231,7 +231,7 @@ Because the default is per system, all Flex skins on a system, including Manic's
 | **32X** | D-pad or joystick, A B C, X Y Z, Start, and a **MODE** button. |
 | **WonderSwan / WonderSwan Color (WS)** | D-pad, joystick, or 4 arrows (X1-X4), A B, the four buttons **Y1 to Y4**, Start, and a **ROT** button that rotates the screen. |
 | **GameCube** | joystick stick, C-stick, D-pad, A B X Y, Z, L R, Start. |
-| **Neo Geo Pocket** | D-pad or Joystick, B, A, Options |
+| **Neo Geo Pocket / Color** | D-pad or Joystick, B, A, Options |
 
 - **6 Button** has **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 button game too: just shrink the ones you don't need.
 
@@ -247,7 +247,7 @@ Because the default is per system, all Flex skins on a system, including Manic's
 - The **Sega CD** and **32X** skins have six buttons. In Manic's settings for the system, set the controller to **6 button** if X, Y and Z don't respond. Both also have a **MODE** button (the Genesis Mode button). It works in the games I tried (for example Eternal Champions on the Sega CD and Doom on the 32X), but only some games use it.
 - The **Flash** skins are a plain gamepad: A B X Y, four shoulder buttons, L3 and R3, Select and Start, plus a **FF** (fast forward) button. They come in two sets: **D-Pad** (a normal D-pad) and **Arrows** (four separate arrow buttons that you can place anywhere: put them close together so you can hit two at once for corner jumps, or spread them out to avoid accidental diagonals). Both send Manic's stick directions. Flash games use the keyboard and mouse, so set your buttons first in Manic's Skin Button Binding: for example set the stick directions to the arrow keys (or WASD) and the face buttons to the game's action keys (this is saved per game). The screen works as a mouse, and it stays accurate when you move or resize the screen. The Flash core has no save states, so these skins have no LOAD or SAVE buttons.
 - The **Virtual Boy** controller has two D-pads, so the VB skins do too. The right one starts a little smaller than the left one on some screens. Move and resize it in the flex editor to suit you.
-
+- The **Neo Geo Pocket** can be used on the **Neo Geo Pocket Color** and still have the custom backgrounds unlike the GB/GBC.
 - The **WonderSwan**: Use the layout that matches your ROT setting, because the core remaps the buttons otherwise, example: dont use the "landscape" button mapping on a vertical game, when i say landscape layout i don't mean the phones physical orientation but the cores rotated mapping. You may have to hit rot and try the buttons for the game because ROT doesn't change the screen shape just the button mapping. You can always squish the screen using the flex menu so landscape games can be played in vertical and look good and so vertical games can be played in landscape.
 
 
@@ -327,7 +327,7 @@ The Genesis `iPhone Only` and `iPad Only` zips are backups with a single layout,
 | Sega CD (D-pad and joystick) | 132 | 18 |
 | 32X (D-pad and joystick) | 132 | 18 |
 | WonderSwan (D-pad and Arrows and joystick) | 198 | 27 |
-| Neo Geo Pocket | 132 | 18 |
+| Neo Geo Pocket / Color | 132 | 18 |
 | **Total** | **3,102** | **423** |
 
 
