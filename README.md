@@ -9,7 +9,7 @@ Looking for MAME / arcade skins? They live in the [arcade skins repo](https://gi
 For a quick start go here [**Starter Packs**](https://github.com/TheMameKing/manic-emu-console-skins/releases/tag/Starter-Packs)
 
 
-All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega, Nintendo, Sony, Adobe or Manic EMU. "Genesis" and "Mega Drive", "Saturn", "Dreamcast", "PS1", "PSP", "N64", "GameCube", "SNES", "NES", "Game Boy", "GB", "GBC", "GBA", "DS", "Virtual Boy", "Game Gear", "Master System", "SG-1000", "PC Engine", "TurboGrafx-16", "3DS", "Flash", "Sega CD", "32X", "WonderSwan", "PS2" and "PS Vita" are only used to say which system the skins are for.
+All art is original. No real game characters, logos or artwork appear on any skin. This project is not affiliated with Sega, Nintendo, Sony, Adobe or Manic EMU. "Genesis" and "Mega Drive", "Saturn", "Dreamcast", "PS1", "PSP", "N64", "GameCube", "SNES", "NES", "Game Boy", "GB", "GBC", "GBA", "DS", "Virtual Boy", "Game Gear", "Master System", "SG-1000", "PC Engine", "TurboGrafx-16", "3DS", "Flash", "Sega CD", "32X", "WonderSwan", "PS2", "PS Vita" and "Neo Geo Pocket/Color" are only used to say which system the skins are for.
 
 **⬇ Download the skins from the Releases page ⬇**
 
