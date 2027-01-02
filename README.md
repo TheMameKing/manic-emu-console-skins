@@ -2,7 +2,7 @@
 
 Controller skins for **console games** in Manic EMU, made by the same author as the [Arcade Skins for Manic EMU](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
-- Big quality of life update for flex skins in the works, moving pills off the "Swipe Bar" so its ready to go out of the box, fading the well behind D-pads to make the cross crisp and take up less game screen, fixing the 1 pt clipping on the PS, Saturn, and DC D-pad, and changing the Soft Light D-pad art to match its theme of light colors so it fits it overall more closely. 
+- Big quality of life update for flex skins in the works, moving pills off the "Swipe Bar" so its ready to go out of the box for both iPad and iPhone portrait layouts, fading the well (50% alpha to the cross's alpha) behind D-pads to make the cross crisp and take up less game screen, fixing the 1 pt clipping on the PS, Saturn, and DC D-pad, and changing the Soft Light D-pad art to match its theme of light colors so it fits it overall more closely. 
 
 For full non-cropped photos go to my [DeltaStyles](https://deltastyles.com/user/3027-TheMameKing)
 
