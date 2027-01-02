@@ -3,7 +3,7 @@
 Controller skins for **console games** in Manic EMU, made by the same author as the [Arcade Skins for Manic EMU](https://github.com/TheMameKing/manic-emu-arcade-skins).
 
 Big Quality-of-Life Update for Flex Skins (In the Works)
-- Out-of-the-Box Ready: Moved menu pills off the iOS Swipe Bar so iPhone and iPad portrait layouts work cleanly right away without accidental app switching.
+- Out-of-the-Box Ready: Moved menu pills off the iOS Swipe Bar so iPhone and iPad portrait layouts work cleanly right away without accidental Load/Save hits.
 - Cleaner D-Pads: Faded the background well to 50% of the cross opacity so the D-pad stays crisp and takes up less game screen.
 - Pixel-Perfect Alignment: Fixed a 1pt D-pad clipping issue on PlayStation, Sega Saturn, and Dreamcast skins.
 - Theme Consistency: Updated the Soft Light D-pad artwork to better match its lighter color palette.
