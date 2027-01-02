@@ -8,6 +8,14 @@ Big Quality-of-Life Update for Flex Skins (In the Works)
 - Pixel-Perfect Alignment: Fixed a 1pt D-pad clipping issue on PlayStation, Sega Saturn, and Dreamcast skins.
 - Theme Consistency: Updated the Soft Light D-pad artwork to better match its lighter color palette.
 
+I will add a note here once this update rolls out
+
+Preview of Solid New Soft Light D-Pad with 50% well. The well is see-thru over a game screen, will update with live gameplay photos once the update is out. This photo is from my contact_sheet_easy.py which you can learn more about here [Tools](https://github.com/TheMameKing/manic-emu-arcade-skins/tree/main/tools)
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/68f96877-4813-4e25-ba72-fdce1a7c1072" />
+
+(Updated last on 1-2-27)
+
 For full non-cropped photos go to my [DeltaStyles](https://deltastyles.com/user/3027-TheMameKing)
 
 Looking for MAME / arcade skins? They live in the [arcade skins repo](https://github.com/TheMameKing/manic-emu-arcade-skins).
